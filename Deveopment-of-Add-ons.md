@@ -24,4 +24,4 @@ exports.destroy = function () {
 
 Every add-on should have a `destroy` method, which is called when the add-on is uninstalled. If an add-on does not have that method, you must restart the application to remove the effects after unistalling it.
 
-If you are instarested in developing an add-on, you can use the [development documentation](https://github.com/asanrom/Showdown-ChatBot/blob/master/doc/development.md) as help.
+If you are instarested in developing an add-on, you can use the [basic development guide](https://github.com/asanrom/Showdown-ChatBot/wiki/Basic-Development-Guide) as help.
