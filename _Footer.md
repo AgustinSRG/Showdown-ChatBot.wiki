@@ -1,0 +1,1 @@
+Showdown ChatBot is distributed under the terms of the [MIT License](https://github.com/asanrom/Showdown-ChatBot/blob/master/LICENSE)
