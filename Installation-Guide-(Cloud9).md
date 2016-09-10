@@ -3,7 +3,7 @@ If you have an account in [Cloud9](https://c9.io/), you can create a workspace w
 **Note:** Many of Cloud9 IPs are locked in [Main Pokemon Showdown Server](play.pokemonshowdown.com), so it is not recommended if you want to use the bot in the main server except your bot account is confirmed (global staff or room driver and higher in a plublic room)
 
 In order to create a workspace in Cloud9 for Showdown ChatBot follow the following steps:
- 1. Go to [Create a new Workspece](https://c9.io/new) option.
+ 1. Go to [Create a new Workspace](https://c9.io/new) option.
  2. Name your workspece and, in `Clone from Git or Mercurial URL` field, put the url `https://github.com/asanrom/Showdown-ChatBot.git`
  3. Press `Create Workspace`. When created, in a terminal run the command `npm start` to start the bot
  4. In the corner UP - Right, press the `Share` option and copy the `application url` in your web browser
