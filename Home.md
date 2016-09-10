@@ -6,7 +6,7 @@ Showdown ChatBot is a [Pokemon Showdown](https://github.com/Zarel/Pokemon-Showdo
 Guides:
 ------------
 
- - Installation Guide: Linux | Windows | [Cloud9](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(Cloud9)) | [OpenShift](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(OpenShift))
+ - **Installation Guide:** Linux | Windows | [Cloud9](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(Cloud9)) | [OpenShift](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(OpenShift))
  - [Basic Configuration Guide](https://github.com/asanrom/Showdown-ChatBot/wiki/Basic-Configuration-Guide)
  - [Basic Development Guide](https://github.com/asanrom/Showdown-ChatBot/wiki/Basic-Development-Guide)
  - [Add-ons Development](https://github.com/asanrom/Showdown-ChatBot/wiki/Deveopment-of-Add-ons)
