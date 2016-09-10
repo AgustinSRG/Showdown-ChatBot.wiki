@@ -110,7 +110,8 @@ Blacklist Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`viewblacklist` | Returns the balcklist of the current chatroom. Note: Requires to set the server url in the administration options in the control pannel. | blacklist | **I**
+`viewblacklist` | Returns the balcklist of the current chatroom. | blacklist | **I**
+`viewblacklisthastebin` | Returns the balcklist of the current chatroom via Hastebin. | blacklist | **I**
 `blacklist <user>, [...]` | Add users to the blacklist | blacklist | **C**
 `unblacklist <user>, [...]` | Removes users from the blacklist | blacklist | **C**
 
@@ -120,7 +121,9 @@ Moderation Module
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
 `viewbannedwords` | Gets the banned words list | banword | **I**
+`viewbannedwordshastebin` | Gets the banned words list via Hastebin | banword | **I**
 `viewzerotolerance` | Gets the zero tolerance list | zerotolerance | **I**
+`viewzerotolerancehastebin` | Gets the zero tolerance list via Hastebin | zerotolerance | **I**
 `checkzerotolerance <room>, <user>` | Checks is an user is in the zero tolerance list | checkzerotol | **I**
 `banword <word>, [banned / inap / insult], [punishment], [std / strict], [std / ignorenicks]` | Adds a banned word | banword | **C**
 `unbanword <word>` | Removes a banned word | banword | **C**
@@ -192,5 +195,6 @@ Join-Phrases Module
 | ----- | ----------  | --- | --- |
 `joinphrase get, <user>` | Gets the join-phrase of an user | joinphrases | **I**
 `listjoinphrases` | Gets the list of join-phrase for the current room | joinphrases | **I**
+`listjoinphraseshastebin` | Gets the list of join-phrase for the current room via hastebin | joinphrases | **I**
 `joinphrase set, <user>, <phrase>` | Sets a join-phrase | joinphrases | **C**
 `joinphrase delete, <user>` | Removes a join-phrase | joinphrases | **C**
