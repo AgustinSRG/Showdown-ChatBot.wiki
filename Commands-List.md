@@ -2,7 +2,7 @@ This guide is an index with all **static commands** present in *Showdown Chatbot
 
 For each command, this guide gives the usage (or different usage modes), the description of what the command does, the permission required to use the command (\* means that the command can be used by anyone via private message, but requires certain permission to make the bot reply in a chat room) and the command type (**A** means Action Command, **C** means Configuration command, **I** means Information Command and **D** means development command)
 
-Note: Arguments with `<>` means they are obligatory. Arguments with `[]` meams they are optional.
+Note: Arguments with `<>` means they are obligatory. Arguments with `[]` means they are optional.
 
 Core Module
 ------------
