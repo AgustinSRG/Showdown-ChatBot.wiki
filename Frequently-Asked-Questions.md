@@ -1,6 +1,10 @@
 **Where I can report bugs or suggestions?**
  - Here: [https://github.com/asanrom/Showdown-ChatBot/issues](https://github.com/asanrom/Showdown-ChatBot/issues)
 
+**How I can update my bot if I have an old version but I do not want to lose the configuration**
+ - If you installed the bot using git, before running the bot use the command `git pull https://github.com/asanrom/Showdown-ChatBot.git` and git will automatically update your bot without touching any configuration files.
+ - If you downloaded a release, just download a newest release and overwrite the files. The configuration files will not be overwritten because they are not present in the release.
+
 **Why can't I use any of the bot commands?**
  - Maybe you forgot configuring the commands in the *Command Parser* menu option at the control panel of your bot.
  - There are commands everyone can use, but the mayority of them require certain rank to be used. You can change this with the command `set` and `grant` or using the control pannel (*Commmand Parser* -> *Permissions*).
