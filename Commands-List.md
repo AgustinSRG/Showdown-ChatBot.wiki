@@ -162,7 +162,7 @@ Battle Module
 `chall <user>, <format>, [team]` | Challenges an user | chall | **A**
 `cancelchallenge` | Cancels current challenge request | chall | **A**
 `searchbattle <format>` | Search a battle in ladder and returns the link | searchbattle | **A**
-`evalbattle <javascript>` | Executes arbitrry javascript in a attle context. Note: Only available on debug mode | *(Only excepted users)* | **D**
+`evalbattle <javascript>` | Executes arbitrry javascript in a battle context. Note: Only available on debug mode | *(Only excepted users)* | **D**
 
 HtmlBox Commands Module
 ------------
