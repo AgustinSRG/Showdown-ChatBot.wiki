@@ -5,6 +5,10 @@
  - If you installed the bot using git, before running the bot use the command `git pull https://github.com/asanrom/Showdown-ChatBot.git` and git will automatically update your bot without touching any configuration files.
  - If you downloaded a release, just download a newest release and overwrite the files. The configuration files will not be overwritten because they are not present in the release.
 
+**How I can exit Showdown-ChatBot application in ordet to restart it**
+ - Go to the control panel to the `Admin` option and use the button `Exit Process`
+ - If you are in the terminal where the application is running, simply use *Ctrl + C*
+
 **Why can't I use any of the bot commands?**
  - Maybe you forgot configuring the commands in the *Command Parser* menu option at the control panel of your bot.
  - There are commands everyone can use, but the mayority of them require certain rank to be used. You can change this with the command `set` and `grant` or using the control pannel (*Commmand Parser* -> *Permissions*).
