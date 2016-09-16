@@ -5,34 +5,34 @@ Para cada comando, esta guía muestra su uso (o diferentes formas de uso), su de
 
 Nota: Los argumentos con `<>` implica que son obligatorios. Los argumentos con `[]` son opcionales.
 
-Core Module
+Módulo Base
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`version` | Gets the bot version | info\* | **I**
-`time` | Gets the bot current time | info\* | **I**
-`uptime` | Gets the uptime (the time since the bot was started) | info\* | **I**
-`seen <user>` | Gets the last time an user was seen by the bot | - | **I**
-`alts <user>` | Gets the alts of an user. Note: There alts are known via renames. Full alts (Ip base) are only available via the /alts server command only for the staff members| - | **I**
-`dyncmdlist` | Gets the dynamic commands list. Note: Requires to set the server url in the administration options in the control pannel. | info\* | **I**
-`joinrooms <room>, [...]` | Command to make the bot joins rooms | joinroom | **A**
-`leaverooms <room>, [...]` | Command to make the bot leaves rooms | joinroom | **A**
-`custom <text>` | Replies with a custom message, no restrictions | send | **A**
-`send <room>, <message>` | Sends a custom message | send | **A**
-`sendpm <user>, <message>` | Sends a custom private message | send | **A**
-`say <text>` | Replies with a custom message, but commands are not allowed | say | **A**
-`exec <cmd>` | Executes a command | - | **A**
-`execdyn <cmd>` | Executes a dynamic command | - | **A**
-`wall <cmd>` | Executes a command and replies with an /announce message | wall\* | **A**
-`setalias <alias>, <command>` | Creates an alias for an existing command | commands | **C**
-`rmalias <alias>` | Removes an alias | commands | **C**
-`temp <text>` | Changes the temporal variable | commands | **C**
-`setcmd <cmd>` | Creates a text dynamic command using the content of the temporal variable | commands | **C**
-`setindexcmd <cmd>` | Creates an empty index dynamic command | commands | **C**
-`setsubcmd <index command>, <subcommand>` | Creates a subcommand for an existing index command using the content of the temporal variable | commands | **C**
-`rmcmd <cmd>` | Removes a dynamic command | commands | **C**
-`rmsubcmd <index command>, <subcommand>` | Removes a subcommand | commands | **C**
+`version` | Ofrece información sobre la versión del bot | info\* | **I**
+`time` | Permite conocer le zona horaria del bot | info\* | **I**
+`uptime` | Indica el tiempo de activiad (el tiempo desde el último reinicio del bot) | info\* | **I**
+`seen <user>` | Comprueba el último momento en el que le bot vio a un determinado usuario | - | **I**
+`alts <user>` | Obtiene la lista de alts conocidas por el ot para un determinado usuario. Estas alts se obtienen con los cambios de nombre. la lista completa de alts solo la puede ver el staff global de Pokemon Showdown| - | **I**
+`dyncmdlist` | Obtiene el link a la lista de comandos dinámicos. Nota: Solo funciona si se especificó la dirección web del panel de control en las opciones de administración del bot. | info\* | **I**
+`joinrooms <sala>, [...]` | Comando para que el bot se una a salas | joinroom | **A**
+`leaverooms <sala>, [...]` | Comando para que el bot abandone salas | joinroom | **A**
+`custom <texto>` | Responde cualquier cosa, sin restricciones | send | **A**
+`send <sala>, <mensaje>` | Envía cualquier cosa | send | **A**
+`sendpm <usuario>, <mensaje>` | Envía un mensaje privado | send | **A**
+`say <texto>` | Responde cualquier cosa, pero no se admiten comandos | say | **A**
+`exec <comando>` | Comando comodín para ejecutar otros comandos | - | **A**
+`execdyn <comando>` | Comando comodín para ejecutar comandos dinámicos | - | **A**
+`wall <comando>` | Ejecuta un comando haciendo que el bot responda con /announce a menos que el comando falle | wall\* | **A**
+`setalias <alias>, <command>` | Crea un alias para un comando | commands | **C**
+`rmalias <alias>` | Elimna un alias de un comando | commands | **C**
+`temp <text>` | Cambia la variable temporal| commands | **C**
+`setcmd <comando>` | Creates a text dynamic command using the content of the temporal variable | commands | **C**
+`setindexcmd <comando>` | Creates an empty index dynamic command | commands | **C**
+`setsubcmd <comando indizado>, <subcommand>` | Creates a subcommand for an existing index command using the content of the temporal variable | commands | **C**
+`rmcmd <comando>` | Removes a dynamic command | commands | **C**
+`rmsubcmd <comando indizado>, <subcommand>` | Removes a subcommand | commands | **C**
 `setcontrolroom <room>, <target room>` | Sets a control room | commands | **C**
 `rmcontrolroom <room>` | Removes a control room | commands | **C**
 `grant <permission>, <rank>` | Configures a permission | grant | **C**
@@ -47,7 +47,7 @@ Core Module
 Pokemon Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `gen <pokemon / item / ability / move>` | Gets the generation of a Pokemon, Item, Ability or Move | pokemon\* | **I**
 `randommoves <pokemon>, [singles / doubles]` | Gets the random battle moves set for a pokemon | pokemon\* | **I**
@@ -67,7 +67,7 @@ Pokemon Module
 Misc Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `regdate [user]` | Gets the register date of an user | - | **I**
 `regtime [user]` | Gets the old of an user accoount | - | **I**
@@ -80,7 +80,7 @@ Misc Module
 Quote-Joke Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `quote` | Gets a random quote | quote\* | **A**
 `joke` | Gets a random joke | quote\* | **A**
@@ -92,7 +92,7 @@ Quote-Joke Module
 Games Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `anagrams <games>, [answer time]` | Craetes a game of anagrams | games | **A**
 `hangman [max fails]` | Creates a game of hangman | games | **A**
@@ -109,7 +109,7 @@ Games Module
 Blacklist Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `viewblacklist` | Returns the balcklist of the current chatroom. | blacklist | **I**
 `viewblacklisthastebin` | Returns the balcklist of the current chatroom via Hastebin. | blacklist | **I**
@@ -119,7 +119,7 @@ Blacklist Module
 Moderation Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `viewbannedwords` | Gets the banned words list | banword | **I**
 `viewbannedwordshastebin` | Gets the banned words list via Hastebin | banword | **I**
@@ -136,7 +136,7 @@ Moderation Module
 Tour Command Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `tour` | Creates a tournament with default parametters | tour | **A**
 `tour <format>` | Creates a tournament with default parametters and custom format | tour | **A**
@@ -147,7 +147,7 @@ Tour Command Module
 Tour Leaderboards Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `toursrank [user], [room]` | Gets the ranking of an user in the leaderboards system | toursrank\* | **I**
 `top [room]` | Gets the Top5 of a room in the leaderboards system | toursrank\* | **I**
@@ -158,7 +158,7 @@ Tour Leaderboards Module
 Battle Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `chall <user>, <format>, [team]` | Challenges an user | chall | **A**
 `cancelchallenge` | Cancels current challenge request | chall | **A**
@@ -168,7 +168,7 @@ Battle Module
 HtmlBox Commands Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `htmlcmdlist` | Gets html-box commands list. Note: Requires to set the server url in the administration options in the control pannel. | info\* | **I**
 `htmlcmd <command>` | Executes a html-box command if exists | htmlboxcmd\* | **A**
@@ -176,7 +176,7 @@ HtmlBox Commands Module
 GitHub Hook Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `gitban <user>` | Adds an user to the github blacklist | gitban | **C**
 `gitunban <user>` | Removes an user from the github blacklist | gitban | **C**
@@ -184,7 +184,7 @@ GitHub Hook Module
 Timers Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `starttimer <minutes>, <seconds>` | Starts a timeout | timer | **A**
 `stoptimer` | Stops the timeout | timer | **A**
@@ -192,7 +192,7 @@ Timers Module
 Join-Phrases Module
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `joinphrase get, <user>` | Gets the join-phrase of an user | joinphrases | **I**
 `listjoinphrases` | Gets the list of join-phrase for the current room | joinphrases | **I**
