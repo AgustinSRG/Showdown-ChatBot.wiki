@@ -15,3 +15,4 @@ Add-ons:
 ------------
  - [Youtube Link Recognition (for YouTube related rooms)](https://gist.github.com/asanrom/c93eb063a57a6937f235df8ee23c1460)
  - [Automated Promotion to Voice (for free rooms or groupchats)](https://gist.github.com/asanrom/a9f3b72015830567bee31dd0a2575274)
+ - [Automated Response Template (for developers)](https://gist.github.com/asanrom/b2fb8630342a87b1f49917bfd2d3669a)
