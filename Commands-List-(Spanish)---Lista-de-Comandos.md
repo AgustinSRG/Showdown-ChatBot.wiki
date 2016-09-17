@@ -13,8 +13,8 @@ Módulo Base
 `version` | Ofrece información sobre la versión del bot | info\* | **I**
 `time` | Permite conocer le zona horaria del bot | info\* | **I**
 `uptime` | Indica el tiempo de activiad (el tiempo desde el último reinicio del bot) | info\* | **I**
-`seen <user>` | Comprueba el último momento en el que le bot vio a un determinado usuario | - | **I**
-`alts <user>` | Obtiene la lista de alts conocidas por el ot para un determinado usuario. Estas alts se obtienen con los cambios de nombre. la lista completa de alts solo la puede ver el staff global de Pokemon Showdown| - | **I**
+`seen <usuario>` | Comprueba el último momento en el que le bot vio a un determinado usuario | - | **I**
+`alts <usuario>` | Obtiene la lista de alts conocidas por el ot para un determinado usuario. Estas alts se obtienen con los cambios de nombre. la lista completa de alts solo la puede ver el staff global de Pokemon Showdown| - | **I**
 `dyncmdlist` | Obtiene el link a la lista de comandos dinámicos. Nota: Solo funciona si se especificó la dirección web del panel de control en las opciones de administración del bot. | info\* | **I**
 `joinrooms <sala>, [...]` | Comando para que el bot se una a salas | joinroom | **A**
 `leaverooms <sala>, [...]` | Comando para que el bot abandone salas | joinroom | **A**
@@ -25,24 +25,24 @@ Módulo Base
 `exec <comando>` | Comando comodín para ejecutar otros comandos | - | **A**
 `execdyn <comando>` | Comando comodín para ejecutar comandos dinámicos | - | **A**
 `wall <comando>` | Ejecuta un comando haciendo que el bot responda con /announce a menos que el comando falle | wall\* | **A**
-`setalias <alias>, <command>` | Crea un alias para un comando | commands | **C**
-`rmalias <alias>` | Elimna un alias de un comando | commands | **C**
-`temp <text>` | Cambia la variable temporal| commands | **C**
-`setcmd <comando>` | Creates a text dynamic command using the content of the temporal variable | commands | **C**
-`setindexcmd <comando>` | Creates an empty index dynamic command | commands | **C**
-`setsubcmd <comando indizado>, <subcommand>` | Creates a subcommand for an existing index command using the content of the temporal variable | commands | **C**
-`rmcmd <comando>` | Removes a dynamic command | commands | **C**
-`rmsubcmd <comando indizado>, <subcommand>` | Removes a subcommand | commands | **C**
-`setcontrolroom <room>, <target room>` | Sets a control room | commands | **C**
-`rmcontrolroom <room>` | Removes a control room | commands | **C**
-`grant <permission>, <rank>` | Configures a permission | grant | **C**
-`set <permission>, <rank>` | Configures a permission in a room | set | **C**
-`lang <language>` | Changes the language of a chat room | set | **C**
-`eval <javascript>` | Executes arbitrry javascript. Note: Only available on debug mode | *(Only excepted users)* | **D**
-`hotpatch` | Reloads the commands source files | *(Only excepted users)*  | **D**
-`parserignore <user>` | Locks an user from using the bot commands | *(Only excepted users)* | **D**
-`parserunignore <user>` | Unlocks an user from using the bot commands | *(Only excepted users)* | **D**
-`null` | Does nothing. Only for development purposes | - | **D**
+`setalias <alias>, <comando>` | Crea un alias para un comando | commands | **C**
+`rmalias <alias>` | Elimina un alias de un comando | commands | **C**
+`temp <texto>` | Cambia la variable temporal| commands | **C**
+`setcmd <comando>` | Crea un comando dinámico de texto haciendo uso de la variable temporal | commands | **C**
+`setindexcmd <comando>` | Crea un comando dinámico indizado | commands | **C**
+`setsubcmd <comando indizado>, <subcomando>` | Crea un subcomando haciendo uso de la variable temporal | commands | **C**
+`rmcmd <comando>` | Elimina un comando dinámico | commands | **C**
+`rmsubcmd <comando indizado>, <subcomando>` | Elimina un subcomando | commands | **C**
+`setcontrolroom <sala>, <target room>` | Establece una sala de control | commands | **C**
+`rmcontrolroom <sala>` | Elimina la configuración de una sala de control | commands | **C**
+`grant <permiso>, <rango>` | Configura el rango necesario para un permiso por defecto | grant | **C**
+`set <permiso>, <rango>` | Lo mismo que `grant` pero específico para una sala | set | **C**
+`lang <idioma>` | Cambie el idioma que usa el bot para una sala | set | **C**
+`eval <javascript>` | Ejecuta un script. Solo disponible e el modo debug | *(Solo desarolladores)* | **D**
+`hotpatch` | Recarga los archivos de comandos | *(Solo desarolladores)*  | **D**
+`parserignore <usuario>` | Bloquea a un usuario para que no pueda usar comandos del bot | *(Solo desarolladores)* | **D**
+`parserunignore <usuario>` | Desbloquea a un usuario para que pueda usar comandos | *(Solo desarolladores)* | **D**
+`null` | Comando comodín que no hace nada | - | **D**
 
 Pokemon Module
 ------------
