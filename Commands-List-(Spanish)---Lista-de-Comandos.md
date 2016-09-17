@@ -44,7 +44,7 @@ Módulo Base
 `parserunignore <usuario>` | Desbloquea a un usuario para que pueda usar comandos | *(Solo desarolladores)* | **D**
 `null` | Comando comodín que no hace nada | - | **D**
 
-Pokemon Module
+Módulo de Pokemon
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -64,7 +64,7 @@ Pokemon Module
 `usagedata <pokemon>, spreads, [tier]` | Gets the most used EV spreads of a pokemon (via Smogon) | usagedata\* | **I**
 `usagedata <pokemon>, teammates, [tier]` | Gets the most used teammates of a pokemon (via Smogon) | usagedata\* | **I**
 
-Misc Module
+Módulo de Miscelánea
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -77,7 +77,7 @@ Misc Module
 `hashpoke <text>` | Gets a pseudo-random pokemon using a text | random\* | **A**
 `randomanswer` | Gets a random anwer (helix, 8ball command) | randomanswer\* | **A**
 
-Quote-Joke Module
+Módulo de Citas y Chistes
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -89,7 +89,7 @@ Quote-Joke Module
 `addjoke <text>` | Adds a joke | editquote | **C**
 `rmjoke <text>` | Removes a joke | editquote | **C**
 
-Games Module
+Módulo de Juegos
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -106,7 +106,7 @@ Games Module
 `end` | Terminates a game | games | **A**
 
 
-Blacklist Module
+Módulo de Lista Negra
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -116,7 +116,7 @@ Blacklist Module
 `blacklist <user>, [...]` | Add users to the blacklist | blacklist | **C**
 `unblacklist <user>, [...]` | Removes users from the blacklist | blacklist | **C**
 
-Moderation Module
+Módulo de Moderación Automática
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -133,7 +133,7 @@ Moderation Module
 `setmoderation <moderation type>, <on / off>` | Configures the moderation filters | moderation | **C**
 `modexception <rank>` | Configures the moderation exception | moderation | **C**
 
-Tour Command Module
+Módulo del Comando para Torneos
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -144,7 +144,7 @@ Tour Command Module
 `tour <format>, time = infinite, users = <max users>` | Creates a tournament with users capacity | tour | **A**
 `tour start` | Starts the tournament (if it does not do it automatically) | tour | **A**
 
-Tour Leaderboards Module
+Módulo de las Clasificaciones de Torneos
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -155,7 +155,7 @@ Tour Leaderboards Module
 `official` | Sets a tournament official | tourofficial | **C**
 `unofficial` | Sets a tournament unofficial | tourofficial | **C**
 
-Battle Module
+Módulo de Combates Automáticos
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -165,7 +165,7 @@ Battle Module
 `searchbattle <format>` | Search a battle in ladder and returns the link | searchbattle | **A**
 `evalbattle <javascript>` | Executes arbitrry javascript in a battle context. Note: Only available on debug mode | *(Only excepted users)* | **D**
 
-HtmlBox Commands Module
+Módulo de Comandos HTML
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -173,7 +173,7 @@ HtmlBox Commands Module
 `htmlcmdlist` | Gets html-box commands list. Note: Requires to set the server url in the administration options in the control pannel. | info\* | **I**
 `htmlcmd <command>` | Executes a html-box command if exists | htmlboxcmd\* | **A**
 
-GitHub Hook Module
+Módulo de GitHub
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -181,7 +181,7 @@ GitHub Hook Module
 `gitban <user>` | Adds an user to the github blacklist | gitban | **C**
 `gitunban <user>` | Removes an user from the github blacklist | gitban | **C**
 
-Timers Module
+Módulo de Timers
 ------------
 
 | Uso | Descripción | Permiso | |
@@ -189,7 +189,7 @@ Timers Module
 `starttimer <minutes>, <seconds>` | Starts a timeout | timer | **A**
 `stoptimer` | Stops the timeout | timer | **A**
 
-Join-Phrases Module
+Módulo de Join Phrases
 ------------
 
 | Uso | Descripción | Permiso | |
