@@ -64,30 +64,30 @@ Módulo de Pokemon
 `usagedata <pokemon>, spreads, [tier]` | Obtiene los sets de EVs + Naturaleza más usados para un pokemon (via Smogon) | usagedata\* | **I**
 `usagedata <pokemon>, teammates, [tier]` | Obtiene los compañeros de equipo más frecuentes para un pokemon (via Smogon) | usagedata\* | **I**
 
-Módulo de Miscelánea
+Módulo de Variedad
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`regdate [user]` | Gets the register date of an user | - | **I**
-`regtime [user]` | Gets the old of an user accoount | - | **I**
-`autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
-`pick <option1>, <option2>, [...]` | Randomly picks between 2 or more options | random\* | **A**
-`poke` | Gets a random pokemon | randpoke\* | **A**
-`hashpoke <text>` | Gets a pseudo-random pokemon using a text | random\* | **A**
-`randomanswer` | Gets a random anwer (helix, 8ball command) | randomanswer\* | **A**
+`regdate [usuario]` | Obtiene la fecha de registro de una cuenta | - | **I**
+`regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | - | **I**
+`autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
+`pick <opción 1>, <opción 2>, [...]` | Elije al azar entre 2 o más opciones | random\* | **A**
+`poke` | Obtiene un pokemon aleatorio | randpoke\* | **A**
+`hashpoke <texto>` | Obtiene un pokemon predeterminado para un texto | random\* | **A**
+`randomanswer` | Responde con una frase aleatoria (Es el clásico comando helix / 8ball) | randomanswer\* | **A**
 
 Módulo de Citas y Chistes
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`quote` | Gets a random quote | quote\* | **A**
-`joke` | Gets a random joke | quote\* | **A**
-`addquote <text>` | Adds a quote | editquote | **C**
-`rmquote <text>` | Removes a quote | editquote | **C**
-`addjoke <text>` | Adds a joke | editquote | **C**
-`rmjoke <text>` | Removes a joke | editquote | **C**
+`quote` | Obtiene una cita aleatoria | quote\* | **A**
+`joke` | Obtiene un chiste aleatorio | quote\* | **A**
+`addquote <texto>` | Incluye una nueva cita | editquote | **C**
+`rmquote <texto>` | Elimina una cita | editquote | **C**
+`addjoke <texto>` | Incluye un nuevo chiste | editquote | **C**
+`rmjoke <texto>` | Elimina un chiste | editquote | **C**
 
 Módulo de Juegos
 ------------
