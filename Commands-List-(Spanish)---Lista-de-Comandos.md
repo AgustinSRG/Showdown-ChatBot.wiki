@@ -49,20 +49,20 @@ Módulo de Pokemon
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`gen <pokemon / item / ability / move>` | Gets the generation of a Pokemon, Item, Ability or Move | pokemon\* | **I**
-`randommoves <pokemon>, [singles / doubles]` | Gets the random battle moves set for a pokemon | pokemon\* | **I**
-`priority <pokemon>` | Gets the priority moves a pokemon can learn | pokemon\* | **I**
-`boosting <pokemon>` | Gets the boosting moves a pokemon can learn | pokemon\* | **I**
-`recovery <pokemon>` | Gets the recovery moves a pokemon can learn | pokemon\* | **I**
-`hazards <pokemon>` | Gets the hazards moves a pokemon can learn | pokemon\* | **I**
-`translate <pokemon / item / ability / move / nature>, [origin language], [target language]` | Translates pokemon stuff | translate\* | **I**
-`usage` | Gets the smogon usage stats link | usage\* | **I**
-`usage <pokemon>, [tier]` | Gets the usage stats of a pokemon (via Smogon) | usage\* | **I**
-`usagedata <pokemon>, moves, [tier]` | Gets the most used moves of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, items, [tier]` | Gets the most used items of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, abilities, [tier]` | Gets the most used abilities of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, spreads, [tier]` | Gets the most used EV spreads of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, teammates, [tier]` | Gets the most used teammates of a pokemon (via Smogon) | usagedata\* | **I**
+`gen <pokemon / objeto / habilidad / movimiento>` | Obtiene la generación a la que pertenece un pokemon, objeto, habilidad  o movimiento | pokemon\* | **I**
+`randommoves <pokemon>, [singles / doubles]` | Obtiene el set de movimientos para random battle de un pokemon | pokemon\* | **I**
+`priority <pokemon>` | Obtiene los movimientos de prioridad que un pokemon puede aprender | pokemon\* | **I**
+`boosting <pokemon>` | Obtiene los movimientos de aumento de características que un pokemon puede aprender | pokemon\* | **I**
+`recovery <pokemon>` | Obtiene los movimientos de recuperación que un pokemon puede aprender | pokemon\* | **I**
+`hazards <pokemon>` | Obtiene los movimientos de hazards que un pokemon puede aprender| pokemon\* | **I**
+`translate <pokemon / objeto / habilidad / movimiento / naturaleza>, [idioma origen], [idioma destino]` | Traduce términos relacionados con Pokemon | translate\* | **I**
+`usage` | Obtiene el enlace a la pagina de estadísticas de Smogon | usage\* | **I**
+`usage <pokemon>, [tier]` | Obtiene el uso medio de un pokemon en ladder (via Smogon) | usage\* | **I**
+`usagedata <pokemon>, moves, [tier]` | Obtiene los movimientos más usados para un pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, items, [tier]` | Obtiene los objetos más usados para un pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, abilities, [tier]` | Obtiene las habilidades más usadas para un pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, spreads, [tier]` | Obtiene los sets de EVs + Naturaleza más usados para un pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, teammates, [tier]` | Obtiene los compañeros de equipo más frecuentes para un pokemon (via Smogon) | usagedata\* | **I**
 
 Módulo de Miscelánea
 ------------
