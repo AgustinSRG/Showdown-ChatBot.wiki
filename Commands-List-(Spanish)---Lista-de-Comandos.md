@@ -138,64 +138,64 @@ Módulo del Comando para Torneos
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`tour` | Creates a tournament with default parametters | tour | **A**
-`tour <format>` | Creates a tournament with default parametters and custom format | tour | **A**
-`tour <format>, time = <seconds to start>` | Creates a tournament with custom signups time | tour | **A**
-`tour <format>, time = infinite, users = <max users>` | Creates a tournament with users capacity | tour | **A**
-`tour start` | Starts the tournament (if it does not do it automatically) | tour | **A**
+`tour` | Crea un torneo con la configuración por defecto | tour | **A**
+`tour <formato / tier>` | Crea un torneo en un formato personalizado | tour | **A**
+`tour <formato / tier>, time = <segundos para iniciar>` | Crea un torneo con un tiempo de inscripciones personalizado | tour | **A**
+`tour <formato / tier>, time = infinite, users = <max jugadores>` | Crea un torneo de tamaño máximo predefinido | tour | **A**
+`tour start` | Inicia un torneo (Si no lo hace por defecto) | tour | **A**
 
 Módulo de las Clasificaciones de Torneos
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`toursrank [user], [room]` | Gets the ranking of an user in the leaderboards system | toursrank\* | **I**
-`top [room]` | Gets the Top5 of a room in the leaderboards system | toursrank\* | **I**
-`tourleaderboards [room]` | Gets the laederboards Top100 of a room. Note: Requires to set the server url in the administration options in the control pannel. | toursrank\* | **I**
-`official` | Sets a tournament official | tourofficial | **C**
-`unofficial` | Sets a tournament unofficial | tourofficial | **C**
+`toursrank [usuario], [sala]` | Obtiene el ranking de torneos de un usuario en una sala | toursrank\* | **I**
+`top [sala]` | Obtiene el TOP5 en clasificaciones de torneos para una sala | toursrank\* | **I**
+`tourleaderboards [sala]` | Obtiene el TOP100 en clasificaciones de torneos para una sala. Nota: Solo funciona si se ha establecido la url del panel de control en las opciones de administración | toursrank\* | **I**
+`official` | Hace que un torneo sea oficial y por tanto contará para las clasificaciones (en caso de que esté configurado para que solo cuenten torneos oficiales) | tourofficial | **C**
+`unofficial` | Hace que un torneo deje de ser oficial | tourofficial | **C**
 
 Módulo de Combates Automáticos
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`chall <user>, <format>, [team]` | Challenges an user | chall | **A**
-`cancelchallenge` | Cancels current challenge request | chall | **A**
-`searchbattle <format>` | Search a battle in ladder and returns the link | searchbattle | **A**
-`evalbattle <javascript>` | Executes arbitrry javascript in a battle context. Note: Only available on debug mode | *(Only excepted users)* | **D**
+`chall <usuario>, <formato>, [ID del equipo a usar]` | Envía un reto a un usuario | chall | **A**
+`cancelchallenge` | Cancela el reto | chall | **A**
+`searchbattle <formato>` | Busca una batalla en ladder y devuelve el link en caso de encontrarla | searchbattle | **A**
+`evalbattle <javascript>` | Ejecuta un script en un contexto de batalla. Nota: Solo disponible en el modo debug | *(Only excepted users)* | **D**
 
 Módulo de Comandos HTML
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`htmlcmdlist` | Gets html-box commands list. Note: Requires to set the server url in the administration options in the control pannel. | info\* | **I**
-`htmlcmd <command>` | Executes a html-box command if exists | htmlboxcmd\* | **A**
+`htmlcmdlist` | Obtiene la lista de comandos HTML. | info\* | **I**
+`htmlcmd <commando>` | Ejecuta un comando html si este existe. Nota: Se pueden ejecutar como cualquier comando sin necesidad de usar este | htmlboxcmd\* | **A**
 
 Módulo de GitHub
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`gitban <user>` | Adds an user to the github blacklist | gitban | **C**
-`gitunban <user>` | Removes an user from the github blacklist | gitban | **C**
+`gitban <usuario>` | Añade un usuario a la lista negra del modulo de GitHub | gitban | **C**
+`gitunban <usuario>` |Elimina un usuario de la lista negra del modulo de GitHub | gitban | **C**
 
 Módulo de Timers
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`starttimer <minutes>, <seconds>` | Starts a timeout | timer | **A**
-`stoptimer` | Stops the timeout | timer | **A**
+`starttimer <minutos>, <segundos>` | Inicia un cronómetro | timer | **A**
+`stoptimer` | Elimina el cronómetro si este no ha terminado | timer | **A**
 
-Módulo de Join Phrases
+Módulo de Frases de Entrada
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`joinphrase get, <user>` | Gets the join-phrase of an user | joinphrases | **I**
-`listjoinphrases` | Gets the list of join-phrase for the current room | joinphrases | **I**
-`listjoinphraseshastebin` | Gets the list of join-phrase for the current room via hastebin | joinphrases | **I**
-`joinphrase set, <user>, <phrase>` | Sets a join-phrase | joinphrases | **C**
-`joinphrase delete, <user>` | Removes a join-phrase | joinphrases | **C**
+`joinphrase get, <usuario>` | Obtiene la frase de entrada de un usuario si este tiene una  | joinphrases | **I**
+`listjoinphrases` | Obtiene la lista de frases de entrada de la sala donde se usa | joinphrases | **I**
+`listjoinphraseshastebin` | Obtiene la lista de frases de entrada de la sala donde se usa via hastebin | joinphrases | **I**
+`joinphrase set, <usuario>, <frase>` | Configura una frase de entrada | joinphrases | **C**
+`joinphrase delete, <usuario>` | Elimina una frase de entrada | joinphrases | **C**
