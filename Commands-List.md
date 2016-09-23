@@ -14,7 +14,7 @@ Core Module
 `uptime` | Gets the uptime (the time since the bot was started) | info\* | **I**
 `seen <user>` | Gets the last time an user was seen by the bot | - | **I**
 `alts <user>` | Gets the alts of an user. Note: There alts are known via renames. Full alts (Ip base) are only available via the /alts server command only for the staff members| - | **I**
-`dyncmdlist` | Gets the dynamic commands list. Note: Requires to set the server url in the administration options in the control pannel. | info\* | **I**
+`dyncmdlist` | Gets the dynamic commands list. | info\* | **I**
 `joinrooms <room>, [...]` | Command to make the bot joins rooms | joinroom | **A**
 `leaverooms <room>, [...]` | Command to make the bot leaves rooms | joinroom | **A**
 `custom <text>` | Replies with a custom message, no restrictions | send | **A**
@@ -169,7 +169,7 @@ HtmlBox Commands Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`htmlcmdlist` | Gets html-box commands list. Note: Requires to set the server url in the administration options in the control pannel. | info\* | **I**
+`htmlcmdlist` | Gets html-box commands list. | info\* | **I**
 `htmlcmd <command>` | Executes a html-box command if exists | htmlboxcmd\* | **A**
 
 GitHub Hook Module
