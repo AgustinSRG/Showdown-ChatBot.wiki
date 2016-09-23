@@ -15,7 +15,7 @@ Módulo Base
 `uptime` | Indica el tiempo de activiad (el tiempo desde el último reinicio del bot) | info\* | **I**
 `seen <usuario>` | Comprueba el último momento en el que le bot vio a un determinado usuario | - | **I**
 `alts <usuario>` | Obtiene la lista de alts conocidas por el ot para un determinado usuario. Estas alts se obtienen con los cambios de nombre. la lista completa de alts solo la puede ver el staff global de Pokemon Showdown| - | **I**
-`dyncmdlist` | Obtiene el link a la lista de comandos dinámicos. Nota: Solo funciona si se especificó la dirección web del panel de control en las opciones de administración del bot. | info\* | **I**
+`dyncmdlist` | Obtiene el link a la lista de comandos dinámicos. | info\* | **I**
 `joinrooms <sala>, [...]` | Comando para que el bot se una a salas | joinroom | **A**
 `leaverooms <sala>, [...]` | Comando para que el bot abandone salas | joinroom | **A**
 `custom <texto>` | Responde cualquier cosa, sin restricciones | send | **A**
@@ -94,16 +94,16 @@ Módulo de Juegos
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`anagrams <games>, [answer time]` | Craetes a game of anagrams | games | **A**
-`hangman [max fails]` | Creates a game of hangman | games | **A**
-`pokeanagrams <games>, [answer time]` | Craetes a game of poke-anagrams | games | **A**
-`pokehangman [max fails]` | Creates a game of poke-hangman | games | **A**
-`trivia <games>, [answer time]` | Craetes a game of trivia | games | **A**
-`kunc <games>, [answer time]` | Creates a game of kunc | games | **A**
-`ambush <max players>` | Craetes a game of ambush | games | **A**
-`blackjack <max players>` | Creates a game of blackjack | games | **A**
-`passbomb <max players>` | Creates a game of pass-the-bomb | games | **A**
-`end` | Terminates a game | games | **A**
+`anagrams <rondas>, [segundos para responder]` | Inicia un juego de anagrams | games | **A**
+`hangman [fallos max]` | Inicia un juego de hangman | games | **A**
+`pokeanagrams <rondas>, [segundos para responder]` | Inicia un juego de poke-anagrams | games | **A**
+`pokehangman [fallos max]` | Inicia un juego de poke-hangman | games | **A**
+`trivia <rondas>, [segundos para responder]` | Inicia un juego de trivia | games | **A**
+`kunc <rondas>, [segundos para responder]` | Inicia un juego de kunc | games | **A**
+`ambush <jugadores max>` | Inicia un juego de ambush | games | **A**
+`blackjack <jugadores max>` | Inicia un juego de blackjack | games | **A**
+`passbomb <jugadores max>` | Inicia un juego de pass-the-bomb | games | **A**
+`end` | Finaliza un juego en marcha | games | **A**
 
 
 Módulo de Lista Negra
