@@ -111,27 +111,27 @@ Módulo de Lista Negra
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`viewblacklist` | Returns the balcklist of the current chatroom. | blacklist | **I**
-`viewblacklisthastebin` | Returns the balcklist of the current chatroom via Hastebin. | blacklist | **I**
-`blacklist <user>, [...]` | Add users to the blacklist | blacklist | **C**
-`unblacklist <user>, [...]` | Removes users from the blacklist | blacklist | **C**
+`viewblacklist` | Visualiza la lista negra de la sala donde se usa. | blacklist | **I**
+`viewblacklisthastebin` | Visualiza la lista negra de la sala donde se usa via Hastebin. | blacklist | **I**
+`blacklist <usuario>, [...]` | Añade nuevos usuarios a la lista negra | blacklist | **C**
+`unblacklist <usuario>, [...]` | Elimina usuarios de la lista negra | blacklist | **C**
 
 Módulo de Moderación Automática
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`viewbannedwords` | Gets the banned words list | banword | **I**
-`viewbannedwordshastebin` | Gets the banned words list via Hastebin | banword | **I**
-`viewzerotolerance` | Gets the zero tolerance list | zerotolerance | **I**
-`viewzerotolerancehastebin` | Gets the zero tolerance list via Hastebin | zerotolerance | **I**
-`checkzerotolerance <room>, <user>` | Checks is an user is in the zero tolerance list | checkzerotol | **I**
-`banword <word>, [banned / inap / insult], [punishment], [std / strict], [std / ignorenicks]` | Adds a banned word | banword | **C**
-`unbanword <word>` | Removes a banned word | banword | **C**
-`addzerotolerance <user>, [min / low / normal / high / max]` | Adds an user to the zero tolerance list | zerotolerance | **C**
-`rmzerotolerance <user>` | Removes an user from the zero tolrance list | zerotolerance | **C**
-`setmoderation <moderation type>, <on / off>` | Configures the moderation filters | moderation | **C**
-`modexception <rank>` | Configures the moderation exception | moderation | **C**
+`viewbannedwords` | Obtiene la lista de frases prohibidas de la sala donde se usa | banword | **I**
+`viewbannedwordshastebin` | Obtiene la lista de frases prohibidas de la sala donde se usa via Hastebin | banword | **I**
+`viewzerotolerance` | Obtiene la lista de tolerancia cero de la sala donde se usa  | zerotolerance | **I**
+`viewzerotolerancehastebin` | Obtiene la lista de tolerancia cero de la sala donde se usa via Hastebin | zerotolerance | **I**
+`checkzerotolerance <sala>, <usuario>` | Comprueba si un usuario está presente en la lista de tolerancia cero | checkzerotol | **I**
+`banword <frase>, [banned / inap / insult], [castigo], [std / strict], [std / ignorenicks]` |Introduce una frase en la lista de frases prohibidas | banword | **C**
+`unbanword <frase>` | Elimina una frase de la lista de frases prohibidas | banword | **C**
+`addzerotolerance <usuario>, [min / low / normal / high / max]` | Añade un usuario a la lista de tolerancia cero | zerotolerance | **C**
+`rmzerotolerance <usuario>` | Elimina un usuario de la lista de tolerancia cero | zerotolerance | **C**
+`setmoderation <tipo de moderación>, <on / off>` | Configura los filtros de moderación | moderation | **C**
+`modexception <rango>` | Configura el rango de excepción a la moderación automática | moderation | **C**
 
 Módulo del Comando para Torneos
 ------------
