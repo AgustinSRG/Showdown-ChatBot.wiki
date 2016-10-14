@@ -35,5 +35,5 @@
  - Option A: You can use the control panel, *Dynamic commands* option.
  - Option B: Use the bot command `temp <command text here>`, then use `setcmd <command name here>`.
 
-**What is the GitHub-Hook option at the control panel**
+**What is the GitHub Dev Bot option at the control panel**
  - Is a developing tool that consists on reporting repository events to a developing room in a Pokemon Showdown server. Read [this](https://developer.github.com/webhooks/creating/) for more information about how to configure it. Note: Use a path like `http://server:port/github/callback`
