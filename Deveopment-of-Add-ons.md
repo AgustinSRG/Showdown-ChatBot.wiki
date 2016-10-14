@@ -15,13 +15,15 @@ const commands = {
 	}
 };
 
-App.parser.addCommands(commands);
+exports.setup = function (App) {
+	App.parser.addCommands(commands);
+};
 
-exports.destroy = function () {
+exports.destroy = function (App) {
 	App.parser.removeCommands(commands);
 };
 ```
 
-Every add-on should have a `destroy` method, which is called when the add-on is uninstalled. If an add-on does not have that method, you must restart the application to remove the effects after unistalling it.
+Every add-on should have a `setup` mathod, called whren the add-on is installed, and a `destroy` method, called when the add-on is uninstalled. If an add-on does not have that methods, you must restart the application to remove the effects after unistalling it.
 
 If you are instarested in developing an add-on, you can use the [basic development guide](https://github.com/asanrom/Showdown-ChatBot/wiki/Basic-Development-Guide) as help.
