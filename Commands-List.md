@@ -102,6 +102,7 @@ Games Module
 `ambush <max players>` | Craetes a game of ambush | games | **A**
 `blackjack <max players>` | Creates a game of blackjack | games | **A**
 `passbomb <max players>` | Creates a game of pass-the-bomb | games | **A**
+`players` | Gets the players list of an active game | games\* | **A**
 `end` | Terminates a game | games | **A**
 
 
