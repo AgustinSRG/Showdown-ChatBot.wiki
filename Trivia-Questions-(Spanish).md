@@ -3,15 +3,20 @@ Usa el add-on Trivia-Easy para introducir estos datos con un copia-pega
 Datos
 ------------
 ¿Cual es el Pokemon con la estadística en puntos de salud más alta? || Blissey
+
 ¿Cual es la habilidad de Venusaur-Mega? || Thick Fat, Sebo
+
 ¿Cuantos PP base tiene el movimiento Hyper Beam (Hiperrayo)? Responder solo con el número. || 5
+
 ¿Cual es es único movimiento del tipo siniestro que aprende Clawitzer? || Dark Pulse, Pulso Umbrío
 
+¿Qué Pokemon, de acuerdo con el horóscopo de Unova/Teselia representa Libra? || Lampent
+
+¿Cual es el movimiento de tipo lucha que garantiza 100% de golpe crítico? || Storm Throw, Llave Corsé
+
+¿Qué habilidad aumenta el poder de los movimientos de tipo fuego cuando el Pokemon está por debajo de 1/3 de sus HP? || Blaze, Mar Llamas
 
 **In progress...**
-	{q: "This is the only Dark-Type move Clawitzer learns", a: "Dark Pulse"},
-	{q: "Which Pokemon according to the Unova horoscope represents Libra?", a: "Lampent"},
-	{q: "What Fighting-type move is guaranteed to cause a critical hit?", a: "Storm Throw"},
 	{q: "What ability boosts the power of Fire-type moves when the Pokemon is below 1/3 of its health?", a: "Blaze"},
 	{q: "What is the subtitle of the first Pokémon movie?", a: "Mewtwo Strikes Back"},
 	{q: "Name a move that can have a 100% chance of flinching the target barring Fake Out.", a: "Fling"},
