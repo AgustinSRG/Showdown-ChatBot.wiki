@@ -153,6 +153,7 @@ Módulo de las Clasificaciones de Torneos
 `toursrank [usuario], [sala]` | Obtiene el ranking de torneos de un usuario en una sala | toursrank\* | **I**
 `top [sala]` | Obtiene el TOP5 en clasificaciones de torneos para una sala | toursrank\* | **I**
 `tourleaderboards [sala]` | Obtiene el TOP100 en clasificaciones de torneos para una sala. Nota: Solo funciona si se ha establecido la url del panel de control en las opciones de administración | toursrank\* | **I**
+`toursrankconfig [sala]` | Obtiene la configuración de puntos en una sala | toursrank\* | **I**
 `official` | Hace que un torneo sea oficial y por tanto contará para las clasificaciones (en caso de que esté configurado para que solo cuenten torneos oficiales) | tourofficial | **C**
 `unofficial` | Hace que un torneo deje de ser oficial | tourofficial | **C**
 
