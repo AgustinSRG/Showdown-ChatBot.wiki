@@ -152,6 +152,7 @@ Tour Leaderboards Module
 `toursrank [user], [room]` | Gets the ranking of an user in the leaderboards system | toursrank\* | **I**
 `top [room]` | Gets the Top5 of a room in the leaderboards system | toursrank\* | **I**
 `tourleaderboards [room]` | Gets the laederboards Top100 of a room. Note: Requires to set the server url in the administration options in the control pannel. | toursrank\* | **I**
+`toursrankconfig [room]` | Gets the points configuration for a room | toursrank\* | **I**
 `official` | Sets a tournament official | tourofficial | **C**
 `unofficial` | Sets a tournament unofficial | tourofficial | **C**
 
