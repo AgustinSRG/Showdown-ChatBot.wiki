@@ -83,7 +83,9 @@ Módulo de Citas y Chistes
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `quote` | Obtiene una cita aleatoria | quote\* | **A**
+`listquotes` | Obtiene el link a la lista de citas. Nota: Solo funciona si se ha establecido la url del panel de control en las opciones de administración | quote\* | **A**
 `joke` | Obtiene un chiste aleatorio | quote\* | **A**
+`listjokes` | Obtiene el link a la lista de chistes. Nota: Solo funciona si se ha establecido la url del panel de control en las opciones de administración | quote\* | **A**
 `addquote <texto>` | Incluye una nueva cita | editquote | **C**
 `rmquote <texto>` | Elimina una cita | editquote | **C**
 `addjoke <texto>` | Incluye un nuevo chiste | editquote | **C**
