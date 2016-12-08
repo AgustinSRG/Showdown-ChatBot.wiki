@@ -82,7 +82,9 @@ Quote-Joke Module
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
 `quote` | Gets a random quote | quote\* | **A**
+`listquotes` | Gets the link to the quotes list. Note: Requires to set the server url in the administration options in the control panel. | quote\* | **A**
 `joke` | Gets a random joke | quote\* | **A**
+`listjokes` | Gets the link to the jokes list.  Note: Requires to set the server url in the administration options in the control panel. | quote\* | **A**
 `addquote <text>` | Adds a quote | editquote | **C**
 `rmquote <text>` | Removes a quote | editquote | **C**
 `addjoke <text>` | Adds a joke | editquote | **C**
@@ -151,7 +153,7 @@ Tour Leaderboards Module
 | ----- | ----------  | --- | --- |
 `toursrank [user], [room]` | Gets the ranking of an user in the leaderboards system | toursrank\* | **I**
 `top [room]` | Gets the Top5 of a room in the leaderboards system | toursrank\* | **I**
-`tourleaderboards [room]` | Gets the laederboards Top100 of a room. Note: Requires to set the server url in the administration options in the control pannel. | toursrank\* | **I**
+`tourleaderboards [room]` | Gets the laederboards Top100 of a room. Note: Requires to set the server url in the administration options in the control panel. | toursrank\* | **I**
 `toursrankconfig [room]` | Gets the points configuration for a room | toursrank\* | **I**
 `official` | Sets a tournament official | tourofficial | **C**
 `unofficial` | Sets a tournament unofficial | tourofficial | **C**
