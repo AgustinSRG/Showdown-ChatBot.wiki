@@ -12,6 +12,7 @@ Core Module
 `version` | Gets the bot version | info\* | **I**
 `time` | Gets the bot current time | info\* | **I**
 `uptime` | Gets the uptime (the time since the bot was started) | info\* | **I**
+`contime` | Gets the connection time (the time since the bot connected to the server) | info\* | **I**
 `seen <user>` | Gets the last time an user was seen by the bot | - | **I**
 `alts <user>` | Gets the alts of an user. Note: There alts are known via renames. Full alts (Ip base) are only available via the /alts server command only for the staff members| - | **I**
 `dyncmdlist` | Gets the dynamic commands list. | info\* | **I**
