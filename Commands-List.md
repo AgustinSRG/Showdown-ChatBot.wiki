@@ -84,12 +84,12 @@ Quote-Joke Module
 | ----- | ----------  | --- | --- |
 `quote` | Gets a random quote | quote\* | **A**
 `listquotes` | Gets the link to the quotes list. Note: Requires to set the server url in the administration options in the control panel. | quote\* | **A**
-`joke` | Gets a random joke | quote\* | **A**
-`listjokes` | Gets the link to the jokes list.  Note: Requires to set the server url in the administration options in the control panel. | quote\* | **A**
+`joke` | Gets a random joke | joke\* | **A**
+`listjokes` | Gets the link to the jokes list.  Note: Requires to set the server url in the administration options in the control panel. | joke\* | **A**
 `addquote <text>` | Adds a quote | editquote | **C**
 `rmquote <text>` | Removes a quote | editquote | **C**
-`addjoke <text>` | Adds a joke | editquote | **C**
-`rmjoke <text>` | Removes a joke | editquote | **C**
+`addjoke <text>` | Adds a joke | editjoke | **C**
+`rmjoke <text>` | Removes a joke | editjoke | **C**
 
 Games Module
 ------------
@@ -114,8 +114,8 @@ Blacklist Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`viewblacklist` | Returns the balcklist of the current chatroom. | blacklist | **I**
-`viewblacklisthastebin` | Returns the balcklist of the current chatroom via Hastebin. | blacklist | **I**
+`viewblacklist` | Returns the balcklist of the current chatroom. | viewblacklist | **I**
+`viewblacklisthastebin` | Returns the balcklist of the current chatroom via Hastebin. | viewblacklist | **I**
 `blacklist <user>, [...]` | Add users to the blacklist | blacklist | **C**
 `unblacklist <user>, [...]` | Removes users from the blacklist | blacklist | **C**
 
@@ -124,10 +124,10 @@ Moderation Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`viewbannedwords` | Gets the banned words list | banword | **I**
-`viewbannedwordshastebin` | Gets the banned words list via Hastebin | banword | **I**
-`viewzerotolerance` | Gets the zero tolerance list | zerotolerance | **I**
-`viewzerotolerancehastebin` | Gets the zero tolerance list via Hastebin | zerotolerance | **I**
+`viewbannedwords` | Gets the banned words list | viewbanwords | **I**
+`viewbannedwordshastebin` | Gets the banned words list via Hastebin | viewbanwords | **I**
+`viewzerotolerance` | Gets the zero tolerance list | viewzerotol | **I**
+`viewzerotolerancehastebin` | Gets the zero tolerance list via Hastebin | viewzerotol | **I**
 `checkzerotolerance <room>, <user>` | Checks is an user is in the zero tolerance list | checkzerotol | **I**
 `banword <word>, [banned / inap / insult], [punishment], [std / strict], [std / ignorenicks]` | Adds a banned word | banword | **C**
 `unbanword <word>` | Removes a banned word | banword | **C**
