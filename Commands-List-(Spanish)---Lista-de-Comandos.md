@@ -85,12 +85,12 @@ Módulo de Citas y Chistes
 | ----- | ----------  | --- | --- |
 `quote` | Obtiene una cita aleatoria | quote\* | **A**
 `listquotes` | Obtiene el link a la lista de citas. Nota: Solo funciona si se ha establecido la url del panel de control en las opciones de administración | quote\* | **A**
-`joke` | Obtiene un chiste aleatorio | quote\* | **A**
-`listjokes` | Obtiene el link a la lista de chistes. Nota: Solo funciona si se ha establecido la url del panel de control en las opciones de administración | quote\* | **A**
+`joke` | Obtiene un chiste aleatorio | joke\* | **A**
+`listjokes` | Obtiene el link a la lista de chistes. Nota: Solo funciona si se ha establecido la url del panel de control en las opciones de administración | joke\* | **A**
 `addquote <texto>` | Incluye una nueva cita | editquote | **C**
 `rmquote <texto>` | Elimina una cita | editquote | **C**
-`addjoke <texto>` | Incluye un nuevo chiste | editquote | **C**
-`rmjoke <texto>` | Elimina un chiste | editquote | **C**
+`addjoke <texto>` | Incluye un nuevo chiste | editjoke | **C**
+`rmjoke <texto>` | Elimina un chiste | editjoke | **C**
 
 Módulo de Juegos
 ------------
@@ -115,8 +115,8 @@ Módulo de Lista Negra
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`viewblacklist` | Visualiza la lista negra de la sala donde se usa. | blacklist | **I**
-`viewblacklisthastebin` | Visualiza la lista negra de la sala donde se usa via Hastebin. | blacklist | **I**
+`viewblacklist` | Visualiza la lista negra de la sala donde se usa. | viewblacklist | **I**
+`viewblacklisthastebin` | Visualiza la lista negra de la sala donde se usa via Hastebin. | viewblacklist | **I**
 `blacklist <usuario>, [...]` | Añade nuevos usuarios a la lista negra | blacklist | **C**
 `unblacklist <usuario>, [...]` | Elimina usuarios de la lista negra | blacklist | **C**
 
@@ -125,10 +125,10 @@ Módulo de Moderación Automática
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`viewbannedwords` | Obtiene la lista de frases prohibidas de la sala donde se usa | banword | **I**
-`viewbannedwordshastebin` | Obtiene la lista de frases prohibidas de la sala donde se usa via Hastebin | banword | **I**
-`viewzerotolerance` | Obtiene la lista de tolerancia cero de la sala donde se usa  | zerotolerance | **I**
-`viewzerotolerancehastebin` | Obtiene la lista de tolerancia cero de la sala donde se usa via Hastebin | zerotolerance | **I**
+`viewbannedwords` | Obtiene la lista de frases prohibidas de la sala donde se usa | viewbanwords | **I**
+`viewbannedwordshastebin` | Obtiene la lista de frases prohibidas de la sala donde se usa via Hastebin | viewbanwords | **I**
+`viewzerotolerance` | Obtiene la lista de tolerancia cero de la sala donde se usa  | viewzerotol | **I**
+`viewzerotolerancehastebin` | Obtiene la lista de tolerancia cero de la sala donde se usa via Hastebin | viewzerotol | **I**
 `checkzerotolerance <sala>, <usuario>` | Comprueba si un usuario está presente en la lista de tolerancia cero | checkzerotol | **I**
 `banword <frase>, [banned / inap / insult], [castigo], [std / strict], [std / ignorenicks]` |Introduce una frase en la lista de frases prohibidas | banword | **C**
 `unbanword <frase>` | Elimina una frase de la lista de frases prohibidas | banword | **C**
