@@ -83,8 +83,10 @@ Quote-Joke Module
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
 `quote` | Gets a random quote | quote\* | **A**
+`searchquote <text>` | Gets a random quote previously filtered | quote\* | **A**
 `listquotes` | Gets the link to the quotes list. Note: Requires to set the server url in the administration options in the control panel. | quote\* | **A**
 `joke` | Gets a random joke | joke\* | **A**
+`searchjoke <text>` | Gets a random joke previously filtered | joke\* | **A**
 `listjokes` | Gets the link to the jokes list.  Note: Requires to set the server url in the administration options in the control panel. | joke\* | **A**
 `addquote <text>` | Adds a quote | editquote | **C**
 `rmquote <text>` | Removes a quote | editquote | **C**
