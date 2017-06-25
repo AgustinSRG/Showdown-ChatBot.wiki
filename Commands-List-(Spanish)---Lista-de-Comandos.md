@@ -206,3 +206,35 @@ Módulo de Frases de Entrada
 `listjoinphraseshastebin` | Obtiene la lista de frases de entrada de la sala donde se usa via hastebin | joinphrases | **I**
 `joinphrase set, <usuario>, <frase>` | Configura una frase de entrada | joinphrases | **C**
 `joinphrase delete, <usuario>` | Elimina una frase de entrada | joinphrases | **C**
+
+Módulo de Subasta de Jugadores
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`auctionstaus` | Permite ver el estado de la subasta | info\* | **I**
+`auctionteams` | Obtiene la lista de equipos | info\* | **I**
+`auctionplayers` | Obtiene la lista de jugadores | info\* | **I**
+`auctionfreeplayers` | Obtiene la lista de jugadores sin equipo | info\* | **I**
+`auctionteaminfo <equipo>` | Obtiene la información de un equipo (dinero, capitanes, jugadores) | info\* | **I**
+`auctionreport` | Obtiene un informe con toda la información de la subasta | auction | **I**
+`nominate` | Comando para nominar | - | **A**
+`passturn` | Comando para pasar el turno | - | **A**
+`bid` | Comando para pujar | - |  **A**
+`endbid` | Detiene una puja (en caso de ser necesario) | auction | **A**
+`makeauction` | Activa la subasta de jugadores en una sala | makeauction | **C**
+`auction team add, <equipo>` | Añade un equipo | auction | **C**
+`auction team remove, <equipo>` | Elimina un equipo | auction | **C**
+`auction players add, <jugador>, [...]` | Añade jugadores | auction | **C**
+`auction players remove, <jugador>, [...]` | Elimina jugadores | auction | **C**
+`auction mincost, <dinero>` | Establece el coste al nominar | auction | **C**
+`auction minplayers, <num. jugadores>` | Establece el número de jugadores para completar un equipo | auction | **C**
+`auction timer, <segundos>` | Establece el tiempo de puja | auction | **C**
+`auction turn, <equipo>` | Establece el turno de nominación | auction | **C**
+`auction stop` | Detiene le subasta (e caso de ser necesario) | auction | **C**
+`auction setmoney, <equipo>, <equipo>` | Establece el dinero de un equipo | auction | **C**
+`auction assign player, <equipo>, <jugador>, <coste>` | Asigna manualmente un jugador a un equipo | auction | **C**
+`auction free player, <jugador>` | Deshace una asignación, devolviendo el dinero | auction | **C**
+`auction captain, <equipo>, <usuario>` | Establece el capitán de un equipo | auction | **C**
+`auction sub-captain, <equipo>, <usuario>` | Establece el sub-capitán de un equipo | auction | **C**
+
