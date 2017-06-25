@@ -215,12 +215,25 @@ Players Auction Module
 `auctionteams` | Gets the teams list | info\* | **I**
 `auctionplayers` | Gets the players list | info\* | **I**
 `auctionfreeplayers` | Gets the list of players without team | info\* | **I**
-`auctionteaminfo` | Gets all the information about a team (money, captains and players) | info\* | **I**
+`auctionteaminfo <team>` | Gets all the information about a team (money, captains and players) | info\* | **I**
 `auctionreport` | Gets a report with all the information about the auction | auction | **I**
 `nominate` | Nominates a player | - | **A**
 `passturn` | Use it to pass the nomination turn | - | **A**
 `bid` | Use it to bid| - |  **A**
 `endbid` | Forces the bid timer to end (for emergency times) | auction | **A**
-`makeauction` | lll | makeauction | **C**
-`makeauction` | lll | auction | **C**
+`makeauction` | Enables players-Auction in a chat room | makeauction | **C**
+`auction team add, <team name>` | Adds a team | auction | **C**
+`auction team remove, <team name>` | Removes a team | auction | **C**
+`auction players add, <player>, [...]` | Adds players | auction | **C**
+`auction players remove, <player>, [...]` | Removes players | auction | **C**
+`auction mincost, <money>` | Sets the nomination cost | auction | **C**
+`auction minplayers, <num. players>` | Sets the number of players to complete a team | auction | **C**
+`auction timer, <seconds>` | Sets the bid timer | auction | **C**
+`auction turn, <team>` | Sets the turn to a team | auction | **C**
+`auction stop` | Use it to stop the auction (for emergency times) | auction | **C**
+`auction setmoney, <team>, <money>` | Sets the money of a team | auction | **C**
+`auction assign player, <team>, <player>, <cost>` | Assigns a player to a team | auction | **C**
+`auction free player, <player>` | Undoes a player assignation | auction | **C**
+`auction captain, <team>, <user>` | Sets the team captain | auction | **C**
+`auction sub-captain, <team>, <user>` | Sets the team sub-captain | auction | **C**
 
