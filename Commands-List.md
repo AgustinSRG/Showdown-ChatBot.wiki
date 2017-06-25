@@ -205,3 +205,22 @@ Join-Phrases Module
 `listjoinphraseshastebin` | Gets the list of join-phrase for the current room via hastebin | joinphrases | **I**
 `joinphrase set, <user>, <phrase>` | Sets a join-phrase | joinphrases | **C**
 `joinphrase delete, <user>` | Removes a join-phrase | joinphrases | **C**
+
+Players Auction Module
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`auctionstaus` | Gets the auction status | info\* | **I**
+`auctionteams` | Gets the teams list | info\* | **I**
+`auctionplayers` | Gets the players list | info\* | **I**
+`auctionfreeplayers` | Gets the list of players without team | info\* | **I**
+`auctionteaminfo` | Gets all the information about a team (money, captains and players) | info\* | **I**
+`auctionreport` | Gets a report with all the information about the auction | auction | **I**
+`nominate` | Nominates a player | - | **A**
+`passturn` | Use it to pass the nomination turn | - | **A**
+`bid` | Use it to bid| - |  **A**
+`endbid` | Forces the bid timer to end (for emergency times) | auction | **A**
+`makeauction` | lll | makeauction | **C**
+`makeauction` | lll | auction | **C**
+
