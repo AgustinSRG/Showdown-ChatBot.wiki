@@ -14,6 +14,6 @@ Guides:
 Add-ons:
 ------------
  - [Youtube Link Recognition (for YouTube related rooms)](https://github.com/asanrom/Showdown-ChatBot/wiki/Add-on:-Youtube-link-recognizer)
- - [Automated Promotion to Voice (for free rooms or groupchats)](https://gist.github.com/asanrom/a9f3b72015830567bee31dd0a2575274)
+ - [Automated Promotion to Voice (for free rooms or groupchats)](https://github.com/asanrom/Showdown-ChatBot/wiki/Add-on:-Automated-promotion-to-voice)
  - [Automated Response Template (for developers)](https://gist.github.com/asanrom/b2fb8630342a87b1f49917bfd2d3669a)
- - [Trivia-Easy for trivia exportables](https://gist.github.com/asanrom/bbb14569517c6ad0c70a234c7c28cb05)
+ - [Trivia-Easy for trivia exportables](https://github.com/asanrom/Showdown-ChatBot/wiki/Add-on:-Trivia-Exportable)
