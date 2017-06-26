@@ -3,7 +3,7 @@
 Configuration
 ------
  - **Rooms** - List of rooms where this feature is available
- - *Youtube_API_Key** - Your own Google API key. You can get one [here](https://developers.google.com/youtube/v3/getting-started).
+ - **Youtube_API_Key** - Your own Google API key. You can get one [here](https://developers.google.com/youtube/v3/getting-started).
 
 Code
 ------
