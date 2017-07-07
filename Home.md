@@ -9,7 +9,7 @@ Commands and FAQ
 Installation
 ------------
 
- - [Installation on GNU/Linux](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(Linux))
+ - [Installation on GNU/Linux](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(GNU-Linux))
  - [Installation on Windows](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(Windows))
  - [Installation on Cloud9](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(Cloud9))
  - [Installation on RedHat/OpenShift](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(OpenShift))
