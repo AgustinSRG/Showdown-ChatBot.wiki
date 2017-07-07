@@ -1,4 +1,4 @@
-In order to install Showdown ChatBot in a GNULinux O.S. follow the following steps:
+In order to install Showdown ChatBot in a GNU/Linux O.S. follow the following steps:
  1. Make sure you have installed [NodeJs](http://nodejs.org/) and [Git](https://git-scm.com/)
  2. Clone Showdown-ChatBot repository using the command:
 ```
@@ -14,5 +14,6 @@ npm install
 npm start
 ```
 If you want to stop it, you can do `Ctrl + C`
+
  6. Open your web browser and go to `http://localhost:8080`, your bot's control panel
  7. Login with `User: admin` and `Password: admin`, then **change your password** or create a new account in `Users` option, give root permission to that account, login with that account and remove the original `admin` account
