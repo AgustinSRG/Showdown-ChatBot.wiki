@@ -52,7 +52,7 @@ In the `Command Parser` menu option, `Permissions` suboption, you can customize 
 7 - Bot Language
 ------------
 
-In the `Bot Language` menu option you can change the language the bot uses into the Pokemon Showdown server, the control panel is only available in english.
+In the `Bot Languages` or `Languages` menu option you can change the language the bot uses into the Pokemon Showdown server, the control panel is only available in english.
 
 8 - Restart the bot
 ------------
