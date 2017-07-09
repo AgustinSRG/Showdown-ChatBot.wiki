@@ -14,10 +14,14 @@ Installation
  - [Installation on Cloud9](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(Cloud9))
  - [Installation on RedHat/OpenShift](https://github.com/asanrom/Showdown-ChatBot/wiki/Installation-Guide-(OpenShift))
 
-Guides
+Configuration
 ------------
 
  - [Basic Configuration Guide](https://github.com/asanrom/Showdown-ChatBot/wiki/Basic-Configuration-Guide)
+
+Development
+------------
+
  - [Basic Development Guide](https://github.com/asanrom/Showdown-ChatBot/wiki/Basic-Development-Guide)
  - [Add-ons Development](https://github.com/asanrom/Showdown-ChatBot/wiki/Deveopment-of-Add-ons)
 
