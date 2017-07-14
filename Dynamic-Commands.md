@@ -57,8 +57,30 @@ They can be deleted the same way as normal dynamic commands.
 Add/Modify Subcomands to Index Commands
 ----------
 
+ - **A: Using the bot's control panel**
+   1. Go to `Dynamic Commands` menu option
+   2. Look for the command and use the options `Add Subcommand` or `Edit Subcommand`
+ 
+ - **B: Using commands**
+   1. Use `.temp <text>` to save the sub-command content
+   2. Use `.setsubcmd <command>, <sub-command>` to create/modify it
+
 Delete Subcomands
 ----------
 
+ - **A: Using the bot's control panel**
+   1. Go to `Dynamic Commands` menu option
+   2. Look for the command and use the option `Delete Subcommand`
+ 
+ - **B: Using commands**
+   1. Use `.rmsubcmd <command>, <sub-command>` to delete it
+
 Aliases
 ----------
+
+You can create custom aliases for your commands.
+
+Using the bot's control panel you can go to `Command Parser` and `Aliases` where you can manage your command aliases.
+
+Using commands, you can use `setalias <alias>, <command>` to create an aliase and `rmalias <alias>` to remove it
+
