@@ -4,6 +4,7 @@ Commands and FAQ
 ------------
 
  - [Commands List](https://github.com/asanrom/Showdown-ChatBot/wiki/Commands-List)
+ - [Commands List (Spanish)](https://github.com/asanrom/Showdown-ChatBot/wiki/Commands-List-(Spanish)---Lista-de-Comandos)
  - [Frequently Asked Questions](https://github.com/asanrom/Showdown-ChatBot/wiki/Frequently-Asked-Questions)
 
 Installation
@@ -18,6 +19,7 @@ Configuration
 ------------
 
  - [Basic Configuration Guide](https://github.com/asanrom/Showdown-ChatBot/wiki/Basic-Configuration-Guide)
+ - [Dynamic Commands](https://github.com/asanrom/Showdown-ChatBot/wiki/Dynamic-Commands)
 
 Development
 ------------
