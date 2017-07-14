@@ -2,6 +2,8 @@ Dynamic commands are those created dynamically by bot administrators. They can b
 
 Dynamic commands are limited, they consist only on responding with a plain text. They can be used for making announcements without copy/paste or for frequently asked questions.
 
+Dynamic commands require the permission `info` for responding in a chat room. If you don not have it, the bot will respond via private message. All dynamic commands can be used with `wall`.
+
 Create a Dynamic Command
 ----------
 
@@ -14,3 +16,49 @@ Create a Dynamic Command
    1. Use `.temp <text>` to save the command content
    2. Use `.setcmd <command>` to create the command
 
+Delete a Dynamic Command
+----------
+
+ - **A: Using the bot's control panel**
+   1. Go to `Dynamic Commands` menu option
+   2. Look for the command and press `Delete Command`
+ 
+ - **B: Using commands**
+   1. Use `.rmcmd <command>` to remove a dynamic command
+
+Modify a Dynamic Command
+----------
+
+ - **A: Using the bot's control panel**
+   1. Go to `Dynamic Commands` menu option
+   2. Look for the command and edit the content in the corresponding textarea
+   3. Press `Edit Command`
+ 
+ - **B: Using commands**
+   1. Use `.temp <text>` to save the command content
+   2. Use `.setcmd <command>` to modify the command
+
+Index Commands
+----------
+Index commands are sets of dynamic commands. Example: `suspect` with `suspect OU, `suspect LC`, etc.
+
+How to create an index command:
+
+ - **A: Using the bot's control panel**
+   1. Go to `Dynamic Commands` menu option
+   2. Select an ID (the command name)
+   3. Press `Add Index Command`
+ 
+ - **B: Using commands**
+   1. Use `.setindexcmd <command>` to create an index command
+
+They can be deleted the same way as normal dynamic commands.
+
+Add/Modify Subcomands to Index Commands
+----------
+
+Delete Subcomands
+----------
+
+Aliases
+----------
