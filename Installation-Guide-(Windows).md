@@ -10,7 +10,7 @@ npm install
 ```
 npm start
 ```
-If you cant to stop it you can do `Ctrl + C`
+If you want to stop it you can do `Ctrl + C`
 
  6. Open your web browser and go to `http://localhost:8080`, your bot's control panel.
  7. Login with `User: admin` and `Password: admin`, then **change your password** or create a new account in `Users` option, give root permission to that account, login with that account and remove the original `admin` account
