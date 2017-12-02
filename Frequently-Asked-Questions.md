@@ -14,7 +14,7 @@
  - There are commands everyone can use, but the mayority of them require certain rank to be used. You can change this with the command `set` and `grant` or using the control pannel (*Commmand Parser* -> *Permissions*).
 
 **My bot gets locked every time it joins the server, what is happening?**
- - Pokemon Showdown has a DNS Blacklist used to avoid spammers and DDos attacks. If you host your bot using a free hosting service like openshift, heroku or cloud9, your bot will get locked.
+ - Pokemon Showdown has a DNS Blacklist used to avoid spammers and DoS attacks. If you host your bot using a free hosting service like openshift, heroku or cloud9, your bot will get locked.
  - A way to solve this is hosting the bot in your personal computer or in a private VPS. Also, global bots and bots with staff rank in public rooms will not get locked.
 
 **What is the Auto-Invite option at the control panel?**
