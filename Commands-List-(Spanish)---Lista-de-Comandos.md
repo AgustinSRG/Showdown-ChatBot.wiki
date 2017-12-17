@@ -77,6 +77,7 @@ Módulo de Variedad
 `poke` | Obtiene un pokemon aleatorio | randpoke\* | **A**
 `hashpoke <texto>` | Obtiene un pokemon predeterminado para un texto | random\* | **A**
 `randomanswer` | Responde con una frase aleatoria (Es el clásico comando helix / 8ball) | randomanswer\* | **A**
+`randomformat` | Obtiene un formato de batalla aleatorio | random\* | **A**
 
 Módulo de Citas y Chistes
 ------------
@@ -237,4 +238,14 @@ Módulo de Subasta de Jugadores
 `auction free player, <jugador>` | Deshace una asignación, devolviendo el dinero | auction | **C**
 `auction captain, <equipo>, <usuario>` | Establece el capitán de un equipo | auction | **C**
 `auction sub-captain, <equipo>, <usuario>` | Establece el sub-capitán de un equipo | auction | **C**
+
+Módulo de Groupchats
+------------
+
+| Uso | Descripción | Permiso | |
+| ----- | ----------  | --- | --- |
+`groupchatvoice <usuario>` | Estable un usuario como voice en un groupchat | groupchats | **A**
+`groupchatdriver <usuario>` | Estable un usuario como driver en un groupchat | groupchats | **A**
+`groupchatmod <usuario>` | Estable un usuario como moderador en un groupchat | groupchats | **A**
+`groupchatdeauth <usuario>` | Estable un usuario como usuario regular por defecto en un groupchat | groupchats | **A**
 
