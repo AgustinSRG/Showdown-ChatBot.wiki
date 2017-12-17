@@ -244,8 +244,8 @@ Módulo de Groupchats
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`groupchatvoice <usuario>` | Estable un usuario como voice en un groupchat | groupchats | **A**
-`groupchatdriver <usuario>` | Estable un usuario como driver en un groupchat | groupchats | **A**
-`groupchatmod <usuario>` | Estable un usuario como moderador en un groupchat | groupchats | **A**
-`groupchatdeauth <usuario>` | Estable un usuario como usuario regular por defecto en un groupchat | groupchats | **A**
+`groupchatvoice <usuario>` | Establece un usuario como voice en un groupchat | groupchats | **A**
+`groupchatdriver <usuario>` | Establece un usuario como driver en un groupchat | groupchats | **A**
+`groupchatmod <usuario>` | Establece un usuario como moderador en un groupchat | groupchats | **A**
+`groupchatdeauth <usuario>` | Establece un usuario como usuario regular por defecto en un groupchat | groupchats | **A**
 
