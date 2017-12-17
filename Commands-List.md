@@ -76,6 +76,7 @@ Misc Module
 `poke` | Gets a random pokemon | randpoke\* | **A**
 `hashpoke <text>` | Gets a pseudo-random pokemon using a text | random\* | **A**
 `randomanswer` | Gets a random anwer (helix, 8ball command) | randomanswer\* | **A**
+`randomformat` | Gets a random format | random\* | **A**
 
 Quote-Joke Module
 ------------
@@ -237,3 +238,12 @@ Players Auction Module
 `auction captain, <team>, <user>` | Sets the team captain | auction | **C**
 `auction sub-captain, <team>, <user>` | Sets the team sub-captain | auction | **C**
 
+Groupchats Module
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`groupchatvoice <user>` | Promotes to voice in a groupchat | groupchats | **A**
+`groupchatdriver <user>` | Promotes to driver in a groupchat | groupchats | **A**
+`groupchatmod <user>` | Promotes to moderator in a groupchat | groupchats | **A**
+`groupchatdeauth <user>` | Removes the rank in a groupchat | groupchats | **A**
