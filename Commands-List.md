@@ -69,8 +69,8 @@ Misc Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`regdate [user]` | Gets the register date of an user | - | **I**
-`regtime [user]` | Gets the old of an user accoount | - | **I**
+`regdate [user]` | Gets the register date of an user | regdate\* | **I**
+`regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
 `autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
 `pick <option1>, <option2>, [...]` | Randomly picks between 2 or more options | random\* | **A**
 `poke` | Gets a random pokemon | randpoke\* | **A**
@@ -101,8 +101,10 @@ Games Module
 | ----- | ----------  | --- | --- |
 `anagrams <games>, [answer time]` | Craetes a game of anagrams | games | **A**
 `hangman [max fails]` | Creates a game of hangman | games | **A**
+`makehangman` | Creates a game of hangman using the Pokemon Showdown plugin. The bot must be driver or above. | games | **A**
 `pokeanagrams <games>, [answer time]` | Craetes a game of poke-anagrams | games | **A**
 `pokehangman [max fails]` | Creates a game of poke-hangman | games | **A**
+`makepokehangman [max fails]` | Creates a game of poke-hangman using the Pokemon Showdown plugin. The bot must be driver or above. | games | **A**
 `trivia <games>, [answer time]` | Craetes a game of trivia | games | **A**
 `kunc <games>, [answer time]` | Creates a game of kunc | games | **A**
 `ambush <max players>` | Craetes a game of ambush | games | **A**
