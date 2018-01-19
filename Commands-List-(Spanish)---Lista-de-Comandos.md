@@ -70,8 +70,8 @@ Módulo de Variedad
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`regdate [usuario]` | Obtiene la fecha de registro de una cuenta | - | **I**
-`regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | - | **I**
+`regdate [usuario]` | Obtiene la fecha de registro de una cuenta | regdate\* | **I**
+`regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | regdate\* | **I**
 `autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
 `pick <opción 1>, <opción 2>, [...]` | Elije al azar entre 2 o más opciones | random\* | **A**
 `poke` | Obtiene un pokemon aleatorio | randpoke\* | **A**
@@ -102,8 +102,10 @@ Módulo de Juegos
 | ----- | ----------  | --- | --- |
 `anagrams <rondas>, [segundos para responder]` | Inicia un juego de anagrams | games | **A**
 `hangman [fallos max]` | Inicia un juego de hangman | games | **A**
+`makehangman` | Inicia un juego de hangman, usando el plugin de Pokemon Showdown. Requiere que el bot sea driver o superior. | games | **A**
 `pokeanagrams <rondas>, [segundos para responder]` | Inicia un juego de poke-anagrams | games | **A**
 `pokehangman [fallos max]` | Inicia un juego de poke-hangman | games | **A**
+`makepokehangman` | Inicia un juego de poke-hangman, usando el plugin de Pokemon Showdown. Requiere que el bot sea driver o superior. | games | **A**
 `trivia <rondas>, [segundos para responder]` | Inicia un juego de trivia | games | **A**
 `kunc <rondas>, [segundos para responder]` | Inicia un juego de kunc | games | **A**
 `ambush <jugadores max>` | Inicia un juego de ambush | games | **A**
