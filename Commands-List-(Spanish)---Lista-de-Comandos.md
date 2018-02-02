@@ -102,10 +102,10 @@ Módulo de Juegos
 | ----- | ----------  | --- | --- |
 `anagrams <rondas>, [segundos para responder]` | Inicia un juego de anagrams | games | **A**
 `hangman [fallos max]` | Inicia un juego de hangman | games | **A**
-`makehangman` | Inicia un juego de hangman, usando el plugin de Pokemon Showdown. Requiere que el bot sea driver o superior. | games | **A**
+`texthangman` | Inicia un juego de hangman (modo texto) | games | **A**
 `pokeanagrams <rondas>, [segundos para responder]` | Inicia un juego de poke-anagrams | games | **A**
 `pokehangman [fallos max]` | Inicia un juego de poke-hangman | games | **A**
-`makepokehangman` | Inicia un juego de poke-hangman, usando el plugin de Pokemon Showdown. Requiere que el bot sea driver o superior. | games | **A**
+`textpokehangman` | Inicia un juego de poke-hangman (modo texto) | games | **A**
 `trivia <rondas>, [segundos para responder]` | Inicia un juego de trivia | games | **A**
 `kunc <rondas>, [segundos para responder]` | Inicia un juego de kunc | games | **A**
 `ambush <jugadores max>` | Inicia un juego de ambush | games | **A**
