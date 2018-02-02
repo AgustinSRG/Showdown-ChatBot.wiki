@@ -101,10 +101,10 @@ Games Module
 | ----- | ----------  | --- | --- |
 `anagrams <games>, [answer time]` | Craetes a game of anagrams | games | **A**
 `hangman [max fails]` | Creates a game of hangman | games | **A**
-`makehangman` | Creates a game of hangman using the Pokemon Showdown plugin. The bot must be driver or above. | games | **A**
+`texthangman` | Creates a game of hangman (text mode) | games | **A**
 `pokeanagrams <games>, [answer time]` | Craetes a game of poke-anagrams | games | **A**
 `pokehangman [max fails]` | Creates a game of poke-hangman | games | **A**
-`makepokehangman [max fails]` | Creates a game of poke-hangman using the Pokemon Showdown plugin. The bot must be driver or above. | games | **A**
+`textpokehangman [max fails]` | Creates a game of poke-hangman (text mode) | games | **A**
 `trivia <games>, [answer time]` | Craetes a game of trivia | games | **A**
 `kunc <games>, [answer time]` | Creates a game of kunc | games | **A**
 `ambush <max players>` | Craetes a game of ambush | games | **A**
