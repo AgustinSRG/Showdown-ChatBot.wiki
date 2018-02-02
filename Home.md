@@ -34,4 +34,5 @@ Public Add-ons
  - [Automated Response Template (for developers)](https://gist.github.com/asanrom/b2fb8630342a87b1f49917bfd2d3669a)
  - [Trivia-Easy for trivia exportables](https://github.com/asanrom/Showdown-ChatBot/wiki/Add-on:-Trivia-Exportable)
  - [Avoid double token bot commands.](https://gist.github.com/asanrom/9385322c6be96432c4bed82ccac5d08e) Examples: ./command or .!command
+ - [Add-on to configure hpoke exceptions](https://gist.github.com/asanrom/39eb25306eecd7f681a30de9940868b3)
 
