@@ -50,11 +50,6 @@ Módulo de Pokemon
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`gen <pokemon / objeto / habilidad / movimiento>` | Obtiene la generación a la que pertenece un pokemon, objeto, habilidad  o movimiento | pokemon\* | **I**
-`randommoves <pokemon>, [singles / doubles]` | Obtiene el set de movimientos para random battle de un pokemon | pokemon\* | **I**
-`priority <pokemon>` | Obtiene los movimientos de prioridad que un pokemon puede aprender | pokemon\* | **I**
-`boosting <pokemon>` | Obtiene los movimientos de aumento de características que un pokemon puede aprender | pokemon\* | **I**
-`recovery <pokemon>` | Obtiene los movimientos de recuperación que un pokemon puede aprender | pokemon\* | **I**
 `hazards <pokemon>` | Obtiene los movimientos de hazards que un pokemon puede aprender| pokemon\* | **I**
 `translate <pokemon / objeto / habilidad / movimiento / naturaleza>, [idioma origen], [idioma destino]` | Traduce términos relacionados con Pokemon | translate\* | **I**
 `usage` | Obtiene el enlace a la pagina de estadísticas de Smogon | usage\* | **I**
