@@ -49,11 +49,6 @@ Pokemon Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`gen <pokemon / item / ability / move>` | Gets the generation of a Pokemon, Item, Ability or Move | pokemon\* | **I**
-`randommoves <pokemon>, [singles / doubles]` | Gets the random battle moves set for a pokemon | pokemon\* | **I**
-`priority <pokemon>` | Gets the priority moves a pokemon can learn | pokemon\* | **I**
-`boosting <pokemon>` | Gets the boosting moves a pokemon can learn | pokemon\* | **I**
-`recovery <pokemon>` | Gets the recovery moves a pokemon can learn | pokemon\* | **I**
 `hazards <pokemon>` | Gets the hazards moves a pokemon can learn | pokemon\* | **I**
 `translate <pokemon / item / ability / move / nature>, [origin language], [target language]` | Translates pokemon stuff | translate\* | **I**
 `usage` | Gets the smogon usage stats link | usage\* | **I**
@@ -69,6 +64,8 @@ Misc Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
+`link <URL>` | Parses a link, reads the mata-data and creates a HTML-BOX with the information or the website | link | **A**
+`link <URL>` | Parses an image link and displays it with HTML-BOX | link | **A**
 `regdate [user]` | Gets the register date of an user | regdate\* | **I**
 `regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
 `autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
