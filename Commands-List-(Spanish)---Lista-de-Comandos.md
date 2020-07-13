@@ -70,6 +70,8 @@ Módulo de Variedad
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
+`link <URL>` | Inspecciona un enlace, lee los metadatos y muestra un HTML-BOX con la información del sitio web | link | **A**
+`image <URL>` | Muestra una imagen en un HTML-BOX | link | **A**
 `regdate [usuario]` | Obtiene la fecha de registro de una cuenta | regdate\* | **I**
 `regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | regdate\* | **I**
 `autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
