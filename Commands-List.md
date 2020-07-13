@@ -65,7 +65,7 @@ Misc Module
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
 `link <URL>` | Parses a link, reads the mata-data and creates a HTML-BOX with the information or the website | link | **A**
-`link <URL>` | Parses an image link and displays it with HTML-BOX | link | **A**
+`image <URL>` | Parses an image link and displays it with HTML-BOX | link | **A**
 `regdate [user]` | Gets the register date of an user | regdate\* | **I**
 `regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
 `autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
