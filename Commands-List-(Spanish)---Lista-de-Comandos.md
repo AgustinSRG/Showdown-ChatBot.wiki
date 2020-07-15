@@ -75,6 +75,7 @@ Módulo de Variedad
 `hashpoke <texto>` | Obtiene un pokemon predeterminado para un texto | random\* | **A**
 `randomanswer` | Responde con una frase aleatoria (Es el clásico comando helix / 8ball) | randomanswer\* | **A**
 `randomformat` | Obtiene un formato de batalla aleatorio | random\* | **A**
+`randomdata` | Muestra un !dt aleatorio (Pokemon, movimientos, objetos o habilidades) | random\* | **A**
 
 Módulo de Citas y Chistes
 ------------
