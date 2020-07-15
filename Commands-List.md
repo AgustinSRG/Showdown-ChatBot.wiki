@@ -74,6 +74,7 @@ Misc Module
 `hashpoke <text>` | Gets a pseudo-random pokemon using a text | random\* | **A**
 `randomanswer` | Gets a random anwer (helix, 8ball command) | randomanswer\* | **A**
 `randomformat` | Gets a random format | random\* | **A**
+`randomdata` | Shows a random !dt (Pokemon, moves, items, abilities) | random\* | **A**
 
 Quote-Joke Module
 ------------
