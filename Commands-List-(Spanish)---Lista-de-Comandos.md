@@ -196,6 +196,9 @@ Módulo de Timers
 | ----- | ----------  | --- | --- |
 `starttimer <minutos>, <segundos>` | Inicia un cronómetro | timer | **A**
 `stoptimer` | Elimina el cronómetro si este no ha terminado | timer | **A**
+`repeat <minutos>, <mensaje>` | Comienza a repetir un mensaje | repeat | **A**
+`clearrepeat` | Deja de repetir el mensaje | repeat | **A**
+`repeatnow` | Envía el mensaje que está siendo repetido | repeat | **A**
 
 Módulo de Frases de Entrada
 ------------
