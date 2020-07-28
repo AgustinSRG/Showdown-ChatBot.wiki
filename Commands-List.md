@@ -195,9 +195,9 @@ Timers Module
 | ----- | ----------  | --- | --- |
 `starttimer <minutes>, <seconds>` | Starts a timeout | timer | **A**
 `stoptimer` | Stops the timeout | timer | **A**
-`repeat <minutes>, <message>` | Starts repeating a message | timer | **A**
-`clearrepeat` | Clears the repeating message | timer | **A**
-`repeatnow` | Sends the repeat message | timer | **A**
+`repeat <minutes>, <message>` | Starts repeating a message | repeat | **A**
+`clearrepeat` | Clears the repeating message | repeat | **A**
+`repeatnow` | Sends the repeat message | repeat | **A**
 
 Join-Phrases Module
 ------------
