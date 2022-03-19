@@ -147,7 +147,7 @@ Tour Command Module
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
 `tour <format>, [elimination/rr]` | Creates a tournament with default parameters | tour | **A**
-`tour <format>, [elimination|rr], [Auto start time (mins)], [Autodq (mins)], [Max users]` | Creates a tournament custom parameters | tour | **A**
+`tour <format>, [elimination/rr], [Auto start time (mins)], [Autodq (mins)], [Max users]` | Creates a tournament custom parameters | tour | **A**
 `tour start` | Starts the tournament (if it does not do it automatically) | tour | **A**
 
 Tour Leaderboards Module
