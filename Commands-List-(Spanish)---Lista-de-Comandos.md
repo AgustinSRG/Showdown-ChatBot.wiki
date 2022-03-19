@@ -147,10 +147,8 @@ Módulo del Comando para Torneos
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`tour` | Crea un torneo con la configuración por defecto | tour | **A**
-`tour <formato / tier>, [elimination/rr]` | Crea un torneo en un formato personalizado | tour | **A**
-`tour <formato / tier>, [elimination/rr], time = <segundos para iniciar>` | Crea un torneo con un tiempo de inscripciones personalizado | tour | **A**
-`tour <formato / tier>, [elimination/rr], time = infinite, users = <max jugadores>` | Crea un torneo de tamaño máximo predefinido | tour | **A**
+`tour <formato / tier>, [elimination/rr]` | Crea un torneo con la configuración por defecto | tour | **A**
+`tour <formato>, [elimination/rr], [Tiempo de inicio (mins)], [Autodq (mins)], [Usuarios máximos], time = <segundos para iniciar>` | Crea un torneo configuración personalizada | tour | **A**
 `tour start` | Inicia un torneo (Si no lo hace por defecto) | tour | **A**
 
 Módulo de las Clasificaciones de Torneos
