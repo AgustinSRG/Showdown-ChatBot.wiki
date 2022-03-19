@@ -52,14 +52,15 @@ Módulo de Pokemon
 | ----- | ----------  | --- | --- |
 `hazards <pokemon>` | Obtiene los movimientos de hazards que un pokemon puede aprender| pokemon\* | **I**
 `translate <pokemon / objeto / habilidad / movimiento / naturaleza>, [idioma origen], [idioma destino]` | Traduce términos relacionados con Pokemon | translate\* | **I**
-`usage` | Obtiene el enlace a la pagina de estadísticas de Smogon | usage\* | **I**
-`usage <pokemon>, [tier]` | Obtiene el uso medio de un pokemon en ladder (via Smogon) | usage\* | **I**
-`usagedata <pokemon>, moves, [tier]` | Obtiene los movimientos más usados para un pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, items, [tier]` | Obtiene los objetos más usados para un pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, abilities, [tier]` | Obtiene las habilidades más usadas para un pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, spreads, [tier]` | Obtiene los sets de EVs + Naturaleza más usados para un pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, teammates, [tier]` | Obtiene los compañeros de equipo más frecuentes para un pokemon (via Smogon) | usagedata\* | **I**
-`usagecard <pokemon>, [tier]` | Muestra los datos de uso de un Pokemon en formato HTML | usagedata | **I**
+`usagelink` | Obtiene el enlace a la pagina de estadísticas de Smogon | usage\* | **I**
+`usage <pokemon>, [tier], [top/high/mid/low]` | Obtiene el uso medio de un pokemon en ladder (via Smogon) | usage\* | **I**
+`usagetop <tier>, [top/high/mid/low]` | Obtiene el top de Pokemon más usados en ladder (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, moves, [tier], [top/high/mid/low]` | Obtiene los movimientos más usados para un pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, items, [tier], [top/high/mid/low]` | Obtiene los objetos más usados para un pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, abilities, [tier], [top/high/mid/low]` | Obtiene las habilidades más usadas para un pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, spreads, [tier], [top/high/mid/low]` | Obtiene los sets de EVs + Naturaleza más usados para un pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, teammates, [tier], [top/high/mid/low]` | Obtiene los compañeros de equipo más frecuentes para un pokemon (via Smogon) | usagedata\* | **I**
+`usagecard <pokemon>, [tier], [top/high/mid/low]` | Muestra los datos de uso de un Pokemon en formato HTML | usagedata | **I**
 
 Módulo de Variedad
 ------------
@@ -147,9 +148,9 @@ Módulo del Comando para Torneos
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `tour` | Crea un torneo con la configuración por defecto | tour | **A**
-`tour <formato / tier>` | Crea un torneo en un formato personalizado | tour | **A**
-`tour <formato / tier>, time = <segundos para iniciar>` | Crea un torneo con un tiempo de inscripciones personalizado | tour | **A**
-`tour <formato / tier>, time = infinite, users = <max jugadores>` | Crea un torneo de tamaño máximo predefinido | tour | **A**
+`tour <formato / tier>, [elimination/rr]` | Crea un torneo en un formato personalizado | tour | **A**
+`tour <formato / tier>, [elimination/rr], time = <segundos para iniciar>` | Crea un torneo con un tiempo de inscripciones personalizado | tour | **A**
+`tour <formato / tier>, [elimination/rr], time = infinite, users = <max jugadores>` | Crea un torneo de tamaño máximo predefinido | tour | **A**
 `tour start` | Inicia un torneo (Si no lo hace por defecto) | tour | **A**
 
 Módulo de las Clasificaciones de Torneos
