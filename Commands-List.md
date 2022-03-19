@@ -51,14 +51,15 @@ Pokemon Module
 | ----- | ----------  | --- | --- |
 `hazards <pokemon>` | Gets the hazards moves a pokemon can learn | pokemon\* | **I**
 `translate <pokemon / item / ability / move / nature>, [origin language], [target language]` | Translates pokemon stuff | translate\* | **I**
-`usage` | Gets the smogon usage stats link | usage\* | **I**
-`usage <pokemon>, [tier]` | Gets the usage stats of a pokemon (via Smogon) | usage\* | **I**
-`usagedata <pokemon>, moves, [tier]` | Gets the most used moves of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, items, [tier]` | Gets the most used items of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, abilities, [tier]` | Gets the most used abilities of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, spreads, [tier]` | Gets the most used EV spreads of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, teammates, [tier]` | Gets the most used teammates of a pokemon (via Smogon) | usagedata\* | **I**
-`usagecard <pokemon>, [tier]` | Shows usage data in HTML box format | usagedata | **I**
+`usagelink` | Gets the smogon usage stats link | usage\* | **I**
+`usage <pokemon>, [tier], [top/high/mid/low]` | Gets the usage stats of a pokemon (via Smogon) | usage\* | **I**
+`usagetop <tier>, [top/high/mid/low]` | Gets the top usage of a tier (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, moves, [tier], [top/high/mid/low]` | Gets the most used moves of a pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, items, [tier], [top/high/mid/low]` | Gets the most used items of a pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, abilities, [tier], [top/high/mid/low]` | Gets the most used abilities of a pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, spreads, [tier], [top/high/mid/low]` | Gets the most used EV spreads of a pokemon (via Smogon) | usagedata\* | **I**
+`usagedata <pokemon>, teammates, [tier], [top/high/mid/low]` | Gets the most used teammates of a pokemon (via Smogon) | usagedata\* | **I**
+`usagecard <pokemon>, [tier], [top/high/mid/low]` | Shows usage data in HTML box format | usagedata | **I**
 
 Misc Module
 ------------
@@ -146,9 +147,9 @@ Tour Command Module
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
 `tour` | Creates a tournament with default parametters | tour | **A**
-`tour <format>` | Creates a tournament with default parametters and custom format | tour | **A**
-`tour <format>, time = <seconds to start>` | Creates a tournament with custom signups time | tour | **A**
-`tour <format>, time = infinite, users = <max users>` | Creates a tournament with users capacity | tour | **A**
+`tour <format>, [elimination/rr]` | Creates a tournament with default parametters and custom format | tour | **A**
+`tour <format>, [elimination/rr], time = <seconds to start>` | Creates a tournament with custom signups time | tour | **A**
+`tour <format>, [elimination/rr], time = infinite, users = <max users>` | Creates a tournament with users capacity | tour | **A**
 `tour start` | Starts the tournament (if it does not do it automatically) | tour | **A**
 
 Tour Leaderboards Module
