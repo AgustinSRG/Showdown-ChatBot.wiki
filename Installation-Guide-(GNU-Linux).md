@@ -7,7 +7,7 @@ git clone https://github.com/asanrom/Showdown-ChatBot.git Showdown-ChatBot
  3. Use `cd Showdown-ChatBot` to enter Showdown-ChatBot folder
  4. Install dependencies using the command:
 ```
-npm install
+npm ci
 ```
  5. In order to start Showdown-ChatBot, run the command:
 ```
