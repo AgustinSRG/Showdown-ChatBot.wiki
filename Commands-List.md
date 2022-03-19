@@ -146,10 +146,8 @@ Tour Command Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`tour` | Creates a tournament with default parametters | tour | **A**
-`tour <format>, [elimination/rr]` | Creates a tournament with default parametters and custom format | tour | **A**
-`tour <format>, [elimination/rr], time = <seconds to start>` | Creates a tournament with custom signups time | tour | **A**
-`tour <format>, [elimination/rr], time = infinite, users = <max users>` | Creates a tournament with users capacity | tour | **A**
+`tour <format>, [elimination/rr]` | Creates a tournament with default parameters | tour | **A**
+`tour <format>, [elimination|rr], [Auto start time (mins)], [Autodq (mins)], [Max users]` | Creates a tournament custom parameters | tour | **A**
 `tour start` | Starts the tournament (if it does not do it automatically) | tour | **A**
 
 Tour Leaderboards Module
