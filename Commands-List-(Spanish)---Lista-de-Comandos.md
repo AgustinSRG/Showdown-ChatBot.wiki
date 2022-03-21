@@ -60,7 +60,7 @@ Módulo de Pokemon
 `usagedata <pokemon>, abilities, [tier], [top/high/mid/low]` | Obtiene las habilidades más usadas para un pokemon (via Smogon) | usagedata\* | **I**
 `usagedata <pokemon>, spreads, [tier], [top/high/mid/low]` | Obtiene los sets de EVs + Naturaleza más usados para un pokemon (via Smogon) | usagedata\* | **I**
 `usagedata <pokemon>, teammates, [tier], [top/high/mid/low]` | Obtiene los compañeros de equipo más frecuentes para un pokemon (via Smogon) | usagedata\* | **I**
-`usagecard <pokemon>, [tier], [top/high/mid/low]` | Muestra los datos de uso de un Pokemon en formato HTML | usagedata | **I**
+`usagecard <pokemon>, [tier], [top/high/mid/low]` | Muestra los datos de uso de un Pokemon en formato HTML | usagedata\* | **I**
 
 Módulo de Variedad
 ------------
