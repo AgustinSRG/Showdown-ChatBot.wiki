@@ -59,7 +59,7 @@ Pokemon Module
 `usagedata <pokemon>, abilities, [tier], [top/high/mid/low]` | Gets the most used abilities of a pokemon (via Smogon) | usagedata\* | **I**
 `usagedata <pokemon>, spreads, [tier], [top/high/mid/low]` | Gets the most used EV spreads of a pokemon (via Smogon) | usagedata\* | **I**
 `usagedata <pokemon>, teammates, [tier], [top/high/mid/low]` | Gets the most used teammates of a pokemon (via Smogon) | usagedata\* | **I**
-`usagecard <pokemon>, [tier], [top/high/mid/low]` | Shows usage data in HTML box format | usagedata | **I**
+`usagecard <pokemon>, [tier], [top/high/mid/low]` | Shows usage data in HTML box format | usagedata\* | **I**
 
 Misc Module
 ------------
