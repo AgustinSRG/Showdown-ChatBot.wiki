@@ -52,14 +52,9 @@ Pokemon Module
 `hazards <pokemon>` | Gets the hazards moves a pokemon can learn | pokemon\* | **I**
 `translate <pokemon / item / ability / move / nature>, [origin language], [target language]` | Translates pokemon stuff | translate\* | **I**
 `usagelink` | Gets the smogon usage stats link | usage\* | **I**
+`usagetop <tier>, [top/high/mid/low]` | Gets the top usage of a tier (via Smogon) | usage\* | **I**
 `usage <pokemon>, [tier], [top/high/mid/low]` | Gets the usage stats of a pokemon (via Smogon) | usage\* | **I**
-`usagetop <tier>, [top/high/mid/low]` | Gets the top usage of a tier (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, moves, [tier], [top/high/mid/low]` | Gets the most used moves of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, items, [tier], [top/high/mid/low]` | Gets the most used items of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, abilities, [tier], [top/high/mid/low]` | Gets the most used abilities of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, spreads, [tier], [top/high/mid/low]` | Gets the most used EV spreads of a pokemon (via Smogon) | usagedata\* | **I**
-`usagedata <pokemon>, teammates, [tier], [top/high/mid/low]` | Gets the most used teammates of a pokemon (via Smogon) | usagedata\* | **I**
-`usagecard <pokemon>, [tier], [top/high/mid/low]` | Shows usage data in HTML box format | usagedata\* | **I**
+`usagedata <pokemon>, [tier], [top/high/mid/low]` | Shows usage data of a Pokemon (via Smogon) | usagedata\* | **I**
 
 Misc Module
 ------------
