@@ -62,8 +62,6 @@ Módulo de Variedad
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`link <URL>` | Inspecciona un enlace, lee los metadatos y muestra un HTML-BOX con la información del sitio web | link | **A**
-`image <URL>` | Muestra una imagen en un HTML-BOX | link | **A**
 `regdate [usuario]` | Obtiene la fecha de registro de una cuenta | regdate\* | **I**
 `regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | regdate\* | **I**
 `autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
@@ -192,8 +190,9 @@ Módulo de Timers
 `starttimer <minutos>, <segundos>` | Inicia un cronómetro | timer | **A**
 `stoptimer` | Elimina el cronómetro si este no ha terminado | timer | **A**
 `repeat <minutos>, <mensaje>` | Comienza a repetir un mensaje | repeat | **A**
-`clearrepeat` | Deja de repetir el mensaje | repeat | **A**
-`repeatnow` | Envía el mensaje que está siendo repetido | repeat | **A**
+`clearrepeat <mensaje>` | Deja de repetir el mensaje | repeat | **A**
+`showrepeats` | Muestra la lista de mensajes que se están repitiendo. | repeat | **I**
+`clearallrepeats` | Deja de repetir todos los mensajes | repeat | **A**
 
 Módulo de Frases de Entrada
 ------------
