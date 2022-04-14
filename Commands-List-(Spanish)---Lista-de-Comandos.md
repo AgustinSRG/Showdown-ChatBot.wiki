@@ -163,7 +163,7 @@ Módulo de Combates Automáticos
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`chall <usuario>, <formato>, [ID del equipo a usar]` | Envía un reto a un usuario | chall | **A**
+`chall <usuario>, <formato>` | Envía un reto a un usuario | chall | **A**
 `cancelchallenge` | Cancela el reto | chall | **A**
 `searchbattle <formato>` | Busca una batalla en ladder y devuelve el link en caso de encontrarla | searchbattle | **A**
 `evalbattle <javascript>` | Ejecuta un script en un contexto de batalla. Nota: Solo disponible en el modo debug | *(Only excepted users)* | **D**
