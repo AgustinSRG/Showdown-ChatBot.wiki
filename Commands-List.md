@@ -61,8 +61,6 @@ Misc Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`link <URL>` | Parses a link, reads the mata-data and creates a HTML-BOX with the information or the website | link | **A**
-`image <URL>` | Parses an image link and displays it with HTML-BOX | link | **A**
 `regdate [user]` | Gets the register date of an user | regdate\* | **I**
 `regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
 `autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
@@ -191,8 +189,9 @@ Timers Module
 `starttimer <minutes>, <seconds>` | Starts a timeout | timer | **A**
 `stoptimer` | Stops the timeout | timer | **A**
 `repeat <minutes>, <message>` | Starts repeating a message | repeat | **A**
-`clearrepeat` | Clears the repeating message | repeat | **A**
-`repeatnow` | Sends the repeat message | repeat | **A**
+`clearrepeat <message>` | Clears the repeating message | repeat | **A**
+`showrepeats` | Shows list of repeating messages | repeat | **I**
+`clearallrepeats` | Clears all repeating messages | repeat | **A**
 
 Join-Phrases Module
 ------------
