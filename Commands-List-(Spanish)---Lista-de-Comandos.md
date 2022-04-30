@@ -69,7 +69,8 @@ Módulo de Variedad
 `poke` | Obtiene un pokemon aleatorio | randpoke\* | **A**
 `hashpoke <texto>` | Obtiene un pokemon predeterminado para un texto | random\* | **A**
 `randomanswer` | Responde con una frase aleatoria (Es el clásico comando helix / 8ball) | randomanswer\* | **A**
-`randomformat` | Obtiene un formato de batalla aleatorio | random\* | **A**
+`randomformat [filtro], [...]` | Obtiene un formato de batalla aleatorio. Se puede filtrar para que el comando tenga ciertas palabras en el nombre. Ejemplo: .randformat doubles | random\* | **A**
+`randomrandomformat [filtro], [...]` | Obtiene un formato de batalla aleatorio con la condición de que sea con equipos aleatorios. Se puede filtrar para que el comando tenga ciertas palabras en el nombre. Ejemplo: .randomrandomformat doubles | random\* | **A**
 `randomdata` | Muestra un !dt aleatorio (Pokemon, movimientos, objetos o habilidades) | random\* | **A**
 
 Módulo de Citas y Chistes
