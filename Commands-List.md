@@ -68,7 +68,8 @@ Misc Module
 `poke` | Gets a random pokemon | randpoke\* | **A**
 `hashpoke <text>` | Gets a pseudo-random pokemon using a text | random\* | **A**
 `randomanswer` | Gets a random anwer (helix, 8ball command) | randomanswer\* | **A**
-`randomformat` | Gets a random format | random\* | **A**
+`randomformat [filter], [...]` | Gets a random format. You can filter so the result contain certain words in the name. Example: .randformat doubles | random\* | **A**
+`randomrandomformat [filter], [...]` | Gets a random format with randomly generated teams. You can filter so the result contain certain words in the name. Example: .randomrandomformat doubles | random\* | **A**
 `randomdata` | Shows a random !dt (Pokemon, moves, items, abilities) | random\* | **A**
 
 Quote-Joke Module
