@@ -245,3 +245,17 @@ Groupchats Module
 `groupchatdriver <user>` | Promotes to driver in a groupchat | groupchats | **A**
 `groupchatmod <user>` | Promotes to moderator in a groupchat | groupchats | **A**
 `groupchatdeauth <user>` | Removes the rank in a groupchat | groupchats | **A**
+
+Randomized Commands Module
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`randcmd <cmd>` | Runs random command. | randcmd | **A**
+`addrand <cmd>, <message>` | Adds an option to random command. Works with /addhtmlbox (for html) and !show (for images or videos) | randadmin | **A**
+`rmrand <cmd>, <message>` | Removes an option of a random command | randadmin | **A**
+`showrand <cmd>` | Shows all the options for a random command | randadmin | **I**
+`rmallrand <cmd>` | Removes all the options for a random command. | randadmin | **A**
+`listrand` | Lists all available random commands. | randadmin | **I**
+`setrandalias <alias>, <cmd>` | Adds an alias for a random command. | randadmin | **A**
+`rmrandalias <alias>` | Removes an alias of a random command.| randadmin | **A**
