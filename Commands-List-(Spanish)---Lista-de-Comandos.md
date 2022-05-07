@@ -247,3 +247,16 @@ Módulo de Groupchats
 `groupchatmod <usuario>` | Establece un usuario como moderador en un groupchat | groupchats | **A**
 `groupchatdeauth <usuario>` | Establece un usuario como usuario regular por defecto en un groupchat | groupchats | **A**
 
+Módulo de comandos aleatorios
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`randcmd <cmd>` | Ejecuta un comando con opciones aleatorias. | randcmd | **A**
+`addrand <cmd>, <mensaje>` | Añade una opción a un comando aleatorio. Funciona con /addhtmlbox (para mostrar html) y !show (para imágenes y vídeos) | randadmin | **A**
+`rmrand <cmd>, <mensaje>` | Elimina una opción de un comando aleatorio. | randadmin | **A**
+`showrand <cmd>` | Muestra todas las opciones de un comando aleatorio. | randadmin | **I**
+`rmallrand <cmd>` | Elimina todas las opciones de un comando aleatorio. | randadmin | **A**
+`listrand` | Lista todos los comandos aleatorios disponibles. | randadmin | **I**
+`setrandalias <alias>, <cmd>` | Crea un alias para un comando aleatorio. | randadmin | **A**
+`rmrandalias <alias>` | Elimina un alias de un comando aleatorio.| randadmin | **A**
