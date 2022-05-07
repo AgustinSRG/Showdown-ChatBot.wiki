@@ -209,7 +209,7 @@ Módulo de Frases de Entrada
 Módulo de Subasta de Jugadores
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `auctionstaus` | Permite ver el estado de la subasta | info\* | **I**
 `auctionteams` | Obtiene la lista de equipos | info\* | **I**
@@ -250,7 +250,7 @@ Módulo de Groupchats
 Módulo de comandos aleatorios
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `randcmd <cmd>` | Ejecuta un comando con opciones aleatorias. | randcmd | **A**
 `addrand <cmd>, <mensaje>` | Añade una opción a un comando aleatorio. Funciona con /addhtmlbox (para mostrar html) y !show (para imágenes y vídeos) | randadmin | **A**
