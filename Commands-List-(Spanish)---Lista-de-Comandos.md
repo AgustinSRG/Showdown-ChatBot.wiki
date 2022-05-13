@@ -157,8 +157,8 @@ Módulo de las Clasificaciones de Torneos
 `official` | Hace que un torneo sea oficial y por tanto contará para las clasificaciones (en caso de que esté configurado para que solo cuenten torneos oficiales) | tourofficial | **C**
 `unofficial` | Hace que un torneo deje de ser oficial | tourofficial | **C**
 `toursrankconfig [sala]` | Obtiene la configuración de puntos en una sala | toursrank\* | **I**
-`settoursrankconfig <sala>, [win: N], [final: N], [semi_final: N], [battle_win: N], [use_ratio: yes/no], [only_official: yes/no]` | Establece la configuración de puntos en una sala | tourldbconfig | **A**
-`resettourleaderboards <sala>` | Reinicia la tabla de puntuaciones de una sala. | tourldbconfig | **A**
+`settoursrankconfig <sala>, [win: N], [final: N], [semi_final: N], [battle_win: N], [use_ratio: yes/no], [only_official: yes/no]` | Establece la configuración de puntos en una sala | tourldbconfig | **C**
+`resettourleaderboards <sala>` | Reinicia la tabla de puntuaciones de una sala. | tourldbconfig | **C**
 
 Módulo de Combates Automáticos
 ------------
