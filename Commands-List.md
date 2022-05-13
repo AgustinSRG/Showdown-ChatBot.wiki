@@ -150,11 +150,14 @@ Tour Leaderboards Module
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
 `toursrank [user], [room]` | Gets the ranking of an user in the leaderboards system | toursrank\* | **I**
-`top [room]` | Gets the Top5 of a room in the leaderboards system | toursrank\* | **I**
-`tourleaderboards [room]` | Gets the laederboards Top100 of a room. Note: Requires to set the server url in the administration options in the control panel. | toursrank\* | **I**
-`toursrankconfig [room]` | Gets the points configuration for a room | toursrank\* | **I**
+`top5 [room]` | Gets the top 5 of a room in the leaderboards system | toursrank\* | **I**
+`top [room]` | Gets the top of a room in the leaderboards system | toursrank\* | **I**
+`tourleaderboards [room]` | Gets the laederboards top 100 of a room. | toursrank\* | **I**
 `official` | Sets a tournament official | tourofficial | **C**
 `unofficial` | Sets a tournament unofficial | tourofficial | **C**
+`toursrankconfig [room]` | Gets the points configuration for a room | toursrank\* | **I**
+`settoursrankconfig <room>, [win: N], [final: N], [semi_final: N], [battle_win: N], [use_ratio: yes/no], [only_official: yes/no]` | Sets the points configuration for a room | tourldbconfig | **C**
+`resettourleaderboards <room>` | Clears the tournaments leaderboard for a room. | tourldbconfig | **C**
 
 Battle Module
 ------------
