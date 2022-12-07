@@ -267,7 +267,7 @@ Módulo de comandos aleatorios
 Módulo de comandos de atajo
 ------------
 
-| Usage | Description | Permission | |
+| Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
 `shortcutcmd <cmd>` | Ejecuta un comando de atajo. | shortcut| **A**
 `makeshortcut<cmd>, .comando arg [&& .comando2 arg2] [&& ...]` | Crea un comando de atajo. Se pueden separar varios comandos con el separador `&&`. | shortcutadmin | **A**
