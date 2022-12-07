@@ -262,4 +262,17 @@ Módulo de comandos aleatorios
 `rmallrand <cmd>` | Elimina todas las opciones de un comando aleatorio. | randadmin | **A**
 `listrand` | Lista todos los comandos aleatorios disponibles. | randadmin | **I**
 `setrandalias <alias>, <cmd>` | Crea un alias para un comando aleatorio. | randadmin | **A**
-`rmrandalias <alias>` | Elimina un alias de un comando aleatorio.| randadmin | **A**
+`rmrandalias <alias>` | Elimina un alias de un comando aleatorio. | randadmin | **A**
+
+Módulo de comandos de atajo
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`shortcutcmd <cmd>` | Ejecuta un comando de atajo. | shortcut| **A**
+`makeshortcut<cmd>, .comando arg [&& .comando2 arg2] [&& ...]` | Crea un comando de atajo. Se pueden separar varios comandos con el separador `&&`. | shortcutadmin | **A**
+`showshortcut <cmd>` | Muestra la configuración de un comando de atajo. | shortcutadmin | **I**
+`rmshortcut <cmd>` | Elimina un comando de atajo. | shortcutadmin | **A**
+`listshortcut` | Lista todos los comandos de atajo disponibles. | shortcutadmin | **I**
+`setshortcutalias <alias>, <cmd>` | Crea un alias para un comando de atajo. | shortcutadmin | **A**
+`rmshortcutalias <alias>` | Elimina un alias de un comando de atajo. | shortcutadmin | **A**
