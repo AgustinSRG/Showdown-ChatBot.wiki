@@ -262,3 +262,16 @@ Randomized Commands Module
 `listrand` | Lists all available random commands. | randadmin | **I**
 `setrandalias <alias>, <cmd>` | Adds an alias for a random command. | randadmin | **A**
 `rmrandalias <alias>` | Removes an alias of a random command.| randadmin | **A**
+
+Shortcut Commands Module
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`shortcutcmd <cmd>` | Runs a shortcut command. | shortcut| **A**
+`makeshortcut<cmd>, .command arg [&& .command2 arg2] [&& ...]` | Creates a shortcut command. You can separate the commands using the `&&` separator. | shortcutadmin | **A**
+`showshortcut <cmd>` | Shows the configuration of a shortcut command. | shortcutadmin | **I**
+`rmshortcut <cmd>` | Removes a shortcut command. | shortcutadmin | **A**
+`listshortcut` | Lists all available shortcut commands. | shortcutadmin | **I**
+`setshortcutalias <alias>, <cmd>` | Adds an alias for a shortcut command. | shortcutadmin | **A**
+`rmshortcutalias <alias>` | Removes an alias of a shortcut command.| shortcutadmin | **A**
