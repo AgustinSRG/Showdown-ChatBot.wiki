@@ -27,14 +27,11 @@ Core Module
 `wall <cmd>` | Executes a command and replies with an /announce message | wall\* | **A**
 `setalias <alias>, <command>` | Creates an alias for an existing command | commands | **C**
 `rmalias <alias>` | Removes an alias | commands | **C**
-`temp <text>` | Changes the temporal variable | commands | **C**
-`setcmd <cmd>` | Creates a text dynamic command using the content of the temporal variable | commands | **C**
+`setcmd <cmd>, <message>` | Creates a text dynamic command | commands | **C**
 `setindexcmd <cmd>` | Creates an empty index dynamic command | commands | **C**
-`setsubcmd <index command>, <subcommand>` | Creates a subcommand for an existing index command using the content of the temporal variable | commands | **C**
+`setsubcmd <index command>, <subcommand>, <message>` | Creates a subcommand for an existing index command | commands | **C**
 `rmcmd <cmd>` | Removes a dynamic command | commands | **C**
 `rmsubcmd <index command>, <subcommand>` | Removes a subcommand | commands | **C**
-`setcontrolroom <room>, <target room>` | Sets a control room | commands | **C**
-`rmcontrolroom <room>` | Removes a control room | commands | **C**
 `grant <permission>, <rank>` | Configures a permission | grant | **C**
 `set <permission>, <rank>` | Configures a permission in a room | set | **C**
 `lang <language>` | Changes the language of a chat room | set | **C**
@@ -42,6 +39,8 @@ Core Module
 `hotpatch` | Reloads the commands source files | *(Only excepted users)*  | **D**
 `parserignore <user>` | Locks an user from using the bot commands | *(Only excepted users)* | **D**
 `parserunignore <user>` | Unlocks an user from using the bot commands | *(Only excepted users)* | **D**
+`setcontrolroom <room>, <target room>` | Sets a control room | *(Only excepted users)* | **C**
+`rmcontrolroom <room>` | Removes a control room | *(Only excepted users)* | **C**
 `null` | Does nothing. Only for development purposes | - | **D**
 
 Pokemon Module
