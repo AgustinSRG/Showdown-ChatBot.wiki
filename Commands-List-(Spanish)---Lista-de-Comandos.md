@@ -29,13 +29,11 @@ Módulo Base
 `setalias <alias>, <comando>` | Crea un alias para un comando | commands | **C**
 `rmalias <alias>` | Elimina un alias de un comando | commands | **C**
 `temp <texto>` | Cambia la variable temporal| commands | **C**
-`setcmd <comando>` | Crea un comando dinámico de texto haciendo uso de la variable temporal | commands | **C**
+`setcmd <comando>, <mensaje>` | Crea un comando dinámico de texto | commands | **C**
 `setindexcmd <comando>` | Crea un comando dinámico indizado | commands | **C**
-`setsubcmd <comando indizado>, <subcomando>` | Crea un subcomando haciendo uso de la variable temporal | commands | **C**
+`setsubcmd <comando indizado>, <subcomando>, <mensaje>` | Crea un subcomando en un comando indizado existente | commands | **C**
 `rmcmd <comando>` | Elimina un comando dinámico | commands | **C**
 `rmsubcmd <comando indizado>, <subcomando>` | Elimina un subcomando | commands | **C**
-`setcontrolroom <sala>, <target room>` | Establece una sala de control | commands | **C**
-`rmcontrolroom <sala>` | Elimina la configuración de una sala de control | commands | **C**
 `grant <permiso>, <rango>` | Configura el rango necesario para un permiso por defecto | grant | **C**
 `set <permiso>, <rango>` | Lo mismo que `grant` pero específico para una sala | set | **C**
 `lang <idioma>` | Cambie el idioma que usa el bot para una sala | set | **C**
@@ -43,6 +41,8 @@ Módulo Base
 `hotpatch` | Recarga los archivos de comandos | *(Solo desarolladores)*  | **D**
 `parserignore <usuario>` | Bloquea a un usuario para que no pueda usar comandos del bot | *(Solo desarolladores)* | **D**
 `parserunignore <usuario>` | Desbloquea a un usuario para que pueda usar comandos | *(Solo desarolladores)* | **D**
+`setcontrolroom <sala>, <target room>` | Establece una sala de control | *(Solo desarolladores)* | **C**
+`rmcontrolroom <sala>` | Elimina la configuración de una sala de control | *(Solo desarolladores)* | **C**
 `null` | Comando comodín que no hace nada | - | **D**
 
 Módulo de Pokemon
