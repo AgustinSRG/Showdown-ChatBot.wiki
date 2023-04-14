@@ -2,7 +2,7 @@ In order to install Showdown ChatBot in a GNU/Linux O.S. follow the following st
  1. Make sure you have installed [NodeJs](http://nodejs.org/) and [Git](https://git-scm.com/)
  2. Clone Showdown-ChatBot repository using the command:
 ```
-git clone https://github.com/asanrom/Showdown-ChatBot.git Showdown-ChatBot
+git clone https://github.com/AgustinSRG/Showdown-ChatBot.git Showdown-ChatBot
 ```
  3. Use `cd Showdown-ChatBot` to enter Showdown-ChatBot folder
  4. Install dependencies using the command:
