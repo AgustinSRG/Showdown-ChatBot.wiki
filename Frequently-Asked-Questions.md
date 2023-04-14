@@ -20,9 +20,9 @@
 **What is the Auto-Invite option at the control panel?**
  - It is a rarely used feature that consists on sending `/invite <room>` to the staff of a private room that has a link with a public room. For example if you have a room for a group of people (the private room) and you want to auto-invite them when they join the lobby (the public room).
 
-**Why the bot is so bad at pokemon battles?**
+**Why is the bot so bad at pokemon battles?**
  - Basically, Pokemon battles require human intelligence (prediction, strategy) and the bot does not have it. The bot uses a pseudo-random algorithm to decide in the battles.
- - Developing an artificial intelligence for Pokemon Showdown may sound interesting, but Pokemon is a game with a lot of lucky factors and usualy based on win ratios. If a bot could get high win ratios with ease, bots would be banned from pokemon showdown (basically because that would be cheating).
+ - Developing an artificial intelligence for the bot may sound interesting, but Pokemon is a game with a lot of lucky factors and usually based on win ratios. If a bot could get high win ratios with ease, bots would be banned from Pokemon Showdown (basically because that would be cheating).
  - The battle module is secondary and only developed for pure fun, to integrate the bot more easily with the rest of users.
 
 **What is the Anti-Spam system option in the Command Parser control panel option**
@@ -33,7 +33,7 @@
 
 **How I add a text command to the bot**
  - Option A: You can use the control panel, *Dynamic commands* option.
- - Option B: Use the bot command `temp <command text here>`, then use `setcmd <command name here>`.
+ - Option B: Use the bot command `setcmd <command name here>, <command text here>`.
 
 **What is the GitHub Dev Bot option at the control panel**
  - Is a developing tool that consists on reporting repository events to a developing room in a Pokemon Showdown server. Read [this](https://developer.github.com/webhooks/creating/) for more information about how to configure it. Note: Use a path like `http://server:port/github/callback`
