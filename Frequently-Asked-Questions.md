@@ -1,8 +1,8 @@
 **Where I can report bugs or suggestions?**
- - Here: [https://github.com/asanrom/Showdown-ChatBot/issues](https://github.com/asanrom/Showdown-ChatBot/issues)
+ - Here: [https://github.com/AgustinSRG/Showdown-ChatBot/issues](https://github.com/AgustinSRG/Showdown-ChatBot/issues)
 
 **How I can update my bot if I have an old version but I do not want to lose the configuration**
- - If you installed the bot using git, before running the bot use the command `git pull https://github.com/asanrom/Showdown-ChatBot.git` and git will automatically update your bot without touching any configuration files.
+ - If you installed the bot using git, before running the bot use the command `git pull https://github.com/AgustinSRG/Showdown-ChatBot.git` and git will automatically update your bot without touching any configuration files.
  - If you downloaded a release, just download a newest release and overwrite the files. The configuration files will not be overwritten because they are not present in the release.
 
 **How I can exit Showdown-ChatBot application in order to restart it**
