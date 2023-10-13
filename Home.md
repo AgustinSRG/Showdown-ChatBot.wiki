@@ -29,8 +29,8 @@ Public Add-ons
 ------------
  - [Youtube Link Recognition (for YouTube related rooms)](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Add-on:-Youtube-link-recognizer)
  - [Automated Promotion to Voice (for free rooms or groupchats)](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Add-on:-Automated-promotion-to-voice)
- - [Automated Response Template (for developers)](https://gist.github.com/AgustinSRG/b2fb8630342a87b1f49917bfd2d3669a)
+ - [Automated Response Template (for developers)](https://gist.github.com/asanrom/b2fb8630342a87b1f49917bfd2d3669a)
  - [Trivia-Easy for trivia exportables](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Add-on:-Trivia-Exportable)
- - [Avoid double token bot commands.](https://gist.github.com/AgustinSRG/9385322c6be96432c4bed82ccac5d08e) Examples: ./command or .!command
- - [Add-on to configure hpoke exceptions](https://gist.github.com/AgustinSRG/39eb25306eecd7f681a30de9940868b3)
+ - [Avoid double token bot commands.](https://gist.github.com/asanrom/9385322c6be96432c4bed82ccac5d08e) Examples: ./command or .!command
+ - [Add-on to configure hpoke exceptions](https://gist.github.com/asanrom/39eb25306eecd7f681a30de9940868b3)
 
