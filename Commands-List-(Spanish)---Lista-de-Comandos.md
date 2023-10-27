@@ -150,15 +150,41 @@ Módulo de las Clasificaciones de Torneos
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`toursrank [usuario], [sala]` | Obtiene el ranking de torneos de un usuario en una sala | toursrank\* | **I**
-`top5 [sala]` | Obtiene el top 5 en clasificaciones de torneos para una sala | toursrank\* | **I**
-`top [sala]` | Obtiene el top en clasificaciones de torneos para una sala | toursrank\* | **I**
-`tourleaderboards [sala]` | Obtiene el top 100 en clasificaciones de torneos para una sala. | toursrank\* | **I**
+`toursrankh [usuario], [sala]` | Obtiene el ranking de torneos de un usuario en una sala | toursrank\* | **I**
+`toph5 [sala]` | Obtiene el top 5 en clasificaciones de torneos para una sala | toursrank\* | **I**
+`toph [sala]` | Obtiene el top en clasificaciones de torneos para una sala | toursrank\* | **I**
+`tourleaderboardsh [sala]` | Obtiene el top 100 en clasificaciones de torneos para una sala. | toursrank\* | **I**
 `official` | Hace que un torneo sea oficial y por tanto contará para las clasificaciones (en caso de que esté configurado para que solo cuenten torneos oficiales) | tourofficial | **C**
 `unofficial` | Hace que un torneo deje de ser oficial | tourofficial | **C**
-`toursrankconfig [sala]` | Obtiene la configuración de puntos en una sala | toursrank\* | **I**
+`toursrankconfigh [sala]` | Obtiene la configuración de puntos en una sala | toursrank\* | **I**
 `settoursrankconfig <sala>, [win: N], [final: N], [semi_final: N], [battle_win: N], [use_ratio: yes/no], [only_official: yes/no]` | Establece la configuración de puntos en una sala | tourldbconfig | **C**
 `resettourleaderboards <sala>` | Reinicia la tabla de puntuaciones de una sala. | tourldbconfig | **C**
+
+Módulo de tablas de clasificaciones personalizadas
+------------
+
+| Uso | Descripción | Permiso | |
+| ----- | ----------  | --- | --- |
+`toursrankh [usuario], [sala]` | Obtiene el ranking de torneos de un usuario en una tabla de clasificaciones | toursrank\* | **I**
+`toph5 [sala]` | Obtiene el top 5 en clasificaciones de torneos para una tabla de clasificaciones| toursrank\* | **I**
+`toph [sala]` | Obtiene el top en clasificaciones de torneos para una tabla de clasificaciones| toursrank\* | **I**
+`tourleaderboardsh [sala]` | Obtiene el top 100 en clasificaciones de torneos para una tabla de clasificaciones. | toursrank\* | **I**
+`official [tabla]` | Hace que un torneo sea oficial y por tanto contará para las clasificaciones (en caso de que esté configurado para que solo cuenten torneos oficiales) | ldbcustomofficial | **C**
+`unofficial [tabla]` | Hace que un torneo deje de ser oficial | ldbcustomofficial | **C**
+`extrapoints <tabla>, <usuario:puntos>, [...]` | Añade o elimina puntos extra a usuarios en una tabla de clasificaciones | ldbcustomofficial | **C**
+`tourldbcustom create, <Name>, <Room>` | Crea una tabla de clasificaciones personalizada para una sala. Si el nombre de la tabla es el mismo que el de la sala, se usará esta tabla en lugar de la tabla del módulo de clasificaciones de torneos | ldbcustomconfig | **C**
+`tourldbcustom set-room, <tabla>, <Room>` | Cambia la sala de una tabla de clasificaciones. | ldbcustomconfig | **C**
+`tourldbcustom rename, <tabla>, <New Name>` | Cambia el nombre de una tabla de clasificaciones. | ldbcustomconfig | **C**
+`tourldbcustom config, <tabla>, win: W, final: F, semi_final: S` | Cambia la configuración de como se calculan los puntos en una tabla de clasificaciones. La fórmula es: `Points = win_count * W + finals_count * F + semi_finals_count * S + extra_points` | ldbcustomconfig | **C**
+`tourldbcustom title, <tabla>, <Title>` | Establece un título para una tabla de clasificaciones. | ldbcustomconfig | **C**
+`tourldbcustom description, <tabla>, <Title>` | Establece una descripción para una tabla de clasificaciones. | ldbcustomconfig | **C**
+`tourldbcustom add-alias, <tabla>, <Alias>` | Añade un alias a una tabla de clasificaciones. | ldbcustomconfig | **C**
+`tourldbcustom rm-alias, <tabla>, <Alias>` | Elimina un alias de una tabla de clasificaciones. | ldbcustomconfig | **C**
+`tourldbcustom auto, <tabla>, <on/off>` | Habilita o deshabilita el modo automático para una tabla de clasificaciones. Si está activado, todos los torneos contarán por defecto para las puntuaciones. | ldbcustomconfig | **C**
+`tourldbcustom info, <tabla>` | Obtiene la configuración de una tabla de clasificaciones. | ldbcustomconfig | **C**
+`tourldbcustom list` | Muestra la lista de todas la tablas de clasificaciones existentes. | ldbcustomconfig | **C**
+`tourldbcustom reset, <tabla>` | Reinicia una tabla de clasificaciones. | ldbcustomconfig | **C**
+`tourldbcustom remove, <tabla>` | Elimina una tabla de clasificaciones. | ldbcustomconfig | **C**
 
 Módulo de Combates Automáticos
 ------------
