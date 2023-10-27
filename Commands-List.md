@@ -148,15 +148,41 @@ Tour Leaderboards Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`toursrank [user], [room]` | Gets the ranking of an user in the leaderboards system | toursrank\* | **I**
-`top5 [room]` | Gets the top 5 of a room in the leaderboards system | toursrank\* | **I**
-`top [room]` | Gets the top of a room in the leaderboards system | toursrank\* | **I**
-`tourleaderboards [room]` | Gets the laederboards top 100 of a room. | toursrank\* | **I**
+`toursrankh [user], [room]` | Gets the ranking of an user in the leaderboards system | toursrank\* | **I**
+`toph5 [room]` | Gets the top 5 of a room in the leaderboards system | toursrank\* | **I**
+`toph [room]` | Gets the top of a room in the leaderboards system | toursrank\* | **I**
+`tourleaderboardsh [room]` | Gets the laederboards top 100 of a room. | toursrank\* | **I**
 `official` | Sets a tournament official | tourofficial | **C**
 `unofficial` | Sets a tournament unofficial | tourofficial | **C**
-`toursrankconfig [room]` | Gets the points configuration for a room | toursrank\* | **I**
+`toursrankconfigh [room]` | Gets the points configuration for a room | toursrank\* | **I**
 `settoursrankconfig <room>, [win: N], [final: N], [semi_final: N], [battle_win: N], [use_ratio: yes/no], [only_official: yes/no]` | Sets the points configuration for a room | tourldbconfig | **C**
 `resettourleaderboards <room>` | Clears the tournaments leaderboard for a room. | tourldbconfig | **C**
+
+Custom Leaderboards Module
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`toursrank [user], [table]` | Gets the ranking of an user in the leaderboards system | ldbcustomrank\* | **I**
+`top5 [table]` | Gets the top 5 of a table in the leaderboards system | ldbcustomrank\* | **I**
+`top [table]` | Gets the top of a table in the leaderboards system | ldbcustomrank\* | **I**
+`tourleaderboards [table]` | Gets the laederboards top 100 of a table. | ldbcustomrank\* | **I**
+`official [table]` | Sets a tournament official | ldbcustomofficial | **C**
+`unofficial [table]` | Sets a tournament unofficial | ldbcustomofficial | **C**
+`extrapoints <table>, <user:points>, [...]` | Adds or removes extra points from users in the leaderboards system | ldbcustomofficial | **C**
+`tourldbcustom create, <Name>, <Room>` | Creates a custom leaderboards table for a room. If the name of the table is the name of the room, it will override the default tournaments leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom set-room, <Table>, <Room>` | Changes the room of a leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom rename, <Table>, <New Name>` | Changes the name of a leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom config, <Table>, win: W, final: F, semi_final: S` | Changes the configuration on how the points are computed for a table. The formula is: `Points = win_count * W + finals_count * F + semi_finals_count * S + extra_points` | ldbcustomconfig | **C**
+`tourldbcustom title, <Table>, <Title>` | Sets a custom title for the leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom description, <Table>, <Title>` | Sets a custom description for the leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom add-alias, <Table>, <Alias>` | Adds an alias for the leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom rm-alias, <Table>, <Alias>` | Removes an alias for the leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom auto, <Table>, <on/off>` | Enables or disables the automatic mode for the leaderboards table. When the automatic mode is enabled, the bot will consider every tournament in the room as official, so it will count for the points. | ldbcustomconfig | **C**
+`tourldbcustom info, <Table>` | Sends the current configguration for a leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom list` | Lists all existing leaderboards tables. | ldbcustomconfig | **C**
+`tourldbcustom reset, <Table>` | Resets the leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom remove, <Table>` | Deletes the leaderboards table. | ldbcustomconfig | **C**
 
 Battle Module
 ------------
@@ -274,3 +300,5 @@ Shortcut Commands Module
 `listshortcut` | Lists all available shortcut commands. | shortcutadmin | **I**
 `setshortcutalias <alias>, <cmd>` | Adds an alias for a shortcut command. | shortcutadmin | **A**
 `rmshortcutalias <alias>` | Removes an alias of a shortcut command.| shortcutadmin | **A**
+
+
