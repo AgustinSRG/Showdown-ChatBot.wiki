@@ -166,7 +166,7 @@ Custom Leaderboards Module
 `toursrank [user], [table]` | Gets the ranking of an user in the leaderboards system | ldbcustomrank\* | **I**
 `top5 [table]` | Gets the top 5 of a table in the leaderboards system | ldbcustomrank\* | **I**
 `top [table]` | Gets the top of a table in the leaderboards system | ldbcustomrank\* | **I**
-`tourleaderboards [table]` | Gets the laederboards top 100 of a table. | ldbcustomrank\* | **I**
+`tourleaderboards [table]` | Gets the leaderboards top 100 of a table. | ldbcustomrank\* | **I**
 `official [table]` | Sets a tournament official | ldbcustomofficial | **C**
 `unofficial [table]` | Sets a tournament unofficial | ldbcustomofficial | **C**
 `extrapoints <table>, <user:points>, [...]` | Adds or removes extra points from users in the leaderboards system | ldbcustomofficial | **C**
@@ -179,7 +179,7 @@ Custom Leaderboards Module
 `tourldbcustom add-alias, <Table>, <Alias>` | Adds an alias for the leaderboards table. | ldbcustomconfig | **C**
 `tourldbcustom rm-alias, <Table>, <Alias>` | Removes an alias for the leaderboards table. | ldbcustomconfig | **C**
 `tourldbcustom auto, <Table>, <on/off>` | Enables or disables the automatic mode for the leaderboards table. When the automatic mode is enabled, the bot will consider every tournament in the room as official, so it will count for the points. | ldbcustomconfig | **C**
-`tourldbcustom info, <Table>` | Sends the current configguration for a leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom info, <Table>` | Sends the current configuration for a leaderboards table. | ldbcustomconfig | **C**
 `tourldbcustom list` | Lists all existing leaderboards tables. | ldbcustomconfig | **C**
 `tourldbcustom reset, <Table>` | Resets the leaderboards table. | ldbcustomconfig | **C**
 `tourldbcustom remove, <Table>` | Deletes the leaderboards table. | ldbcustomconfig | **C**
