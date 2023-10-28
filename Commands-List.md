@@ -221,6 +221,7 @@ Timers Module
 `timer <duration, e.g. 15m 30s>, [name]` | Starts a timer, specifying the duration, and a name. | timer | **A**
 `timer <minutes>, <seconds>` | Starts a timer, specifying the minutes and seconds | timer | **A**
 `stoptimer [name]` | Stops a timer before it reaches its natural end | timer | **A**
+`stopalltimers` | Stops all active timers in the room | timer | **A**
 `repeat <minutes>, <message>` | Starts repeating a message | repeat | **A**
 `clearrepeat <message>` | Clears the repeating message | repeat | **A**
 `showrepeats` | Shows list of repeating messages | repeat | **I**
