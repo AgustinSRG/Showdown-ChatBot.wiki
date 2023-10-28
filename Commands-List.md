@@ -215,8 +215,12 @@ Timers Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`starttimer <minutes>, <seconds>` | Starts a timeout | timer | **A**
-`stoptimer` | Stops the timeout | timer | **A**
+`timer` | Displays all the active timers in the room | timer\* | **I**
+`timer [name]` | Displays an active timer with the specified name in the room | timer\* | **I**
+`timer <duration, e.g. 15m 30s>` | Starts a timer, specifying the duration | timer | **A**
+`timer <duration, e.g. 15m 30s>, [name]` | Starts a timer, specifying the duration, and a name. | timer | **A**
+`timer <minutes>, <seconds>` | Starts a timer, specifying the minutes and seconds | timer | **A**
+`stoptimer [name]` | Stops a timer before it reaches its natural end | timer | **A**
 `repeat <minutes>, <message>` | Starts repeating a message | repeat | **A**
 `clearrepeat <message>` | Clears the repeating message | repeat | **A**
 `showrepeats` | Shows list of repeating messages | repeat | **I**
