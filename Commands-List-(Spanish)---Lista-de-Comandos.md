@@ -217,8 +217,12 @@ Módulo de Timers
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`starttimer <minutos>, <segundos>` | Inicia un cronómetro | timer | **A**
-`stoptimer` | Elimina el cronómetro si este no ha terminado | timer | **A**
+`timer` | Muestra los cronómetros activos en la sala | timer\* | **I**
+`timer [nombre]` | Muestra un cronómetro activo con el nombre especificado en la sala | timer\* | **I**
+`timer <duración, ejemplo: 15m 30s>` | Inicia un cronómetro con la duración especificada | timer | **A**
+`timer <duración, ejemplo: 15m 30s>, [nombre]` | Inicia un cronómetro con la duración especificada, y un nombre | timer | **A**
+`timer <minutes>, <seconds>` | Inicia un cronómetro, especificando la duración en minutos y segundos | timer | **A**
+`stoptimer [nombre]` | Elimina un cronómetro si este no ha terminado | timer | **A**
 `repeat <minutos>, <mensaje>` | Comienza a repetir un mensaje | repeat | **A**
 `clearrepeat <mensaje>` | Deja de repetir el mensaje | repeat | **A**
 `showrepeats` | Muestra la lista de mensajes que se están repitiendo. | repeat | **I**
