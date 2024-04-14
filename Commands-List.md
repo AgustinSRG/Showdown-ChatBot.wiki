@@ -18,6 +18,7 @@ Core Module
 `dyncmdlist` | Gets the dynamic commands list. | info\* | **I**
 `joinrooms <room>, [...]` | Command to make the bot joins rooms | joinroom | **A**
 `leaverooms <room>, [...]` | Command to make the bot leaves rooms | joinroom | **A**
+`reconnect` | Forces the bot to reconnect to the server | reconnect | **A**
 `custom <text>` | Replies with a custom message, no restrictions | send | **A**
 `send <room>, <message>` | Sends a custom message | send | **A**
 `sendpm <user>, <message>` | Sends a custom private message | send | **A**
@@ -224,6 +225,7 @@ Timers Module
 `stopalltimers` | Stops all active timers in the room | timer | **A**
 `repeat <minutes>, <message>` | Starts repeating a message | repeat | **A**
 `clearrepeat <message>` | Clears the repeating message | repeat | **A**
+`clearrepeatroom <room>, <message>` | Clears the repeating message for the room | clearrepeatroom | **A**
 `showrepeats` | Shows list of repeating messages | repeat | **I**
 `clearallrepeats` | Clears all repeating messages | repeat | **A**
 
