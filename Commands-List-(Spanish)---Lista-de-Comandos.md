@@ -19,6 +19,7 @@ Módulo Base
 `dyncmdlist` | Obtiene el link a la lista de comandos dinámicos. | info\* | **I**
 `joinrooms <sala>, [...]` | Comando para que el bot se una a salas | joinroom | **A**
 `leaverooms <sala>, [...]` | Comando para que el bot abandone salas | joinroom | **A**
+`reconnect` | Fuerza al bot a reconectarse al servidor | reconnect | **A**
 `custom <texto>` | Responde cualquier cosa, sin restricciones | send | **A**
 `send <sala>, <mensaje>` | Envía cualquier cosa | send | **A**
 `sendpm <usuario>, <mensaje>` | Envía un mensaje privado | send | **A**
@@ -226,6 +227,7 @@ Módulo de Timers
 `stopalltimers` | Elimina todos los cronómetros activos de la sala | timer | **A**
 `repeat <minutos>, <mensaje>` | Comienza a repetir un mensaje | repeat | **A**
 `clearrepeat <mensaje>` | Deja de repetir el mensaje | repeat | **A**
+`clearrepeatroom <sala>, <mensaje>` | Deja de repetir el mensaje en la sala | clearrepeatroom | **A**
 `showrepeats` | Muestra la lista de mensajes que se están repitiendo. | repeat | **I**
 `clearallrepeats` | Deja de repetir todos los mensajes | repeat | **A**
 
