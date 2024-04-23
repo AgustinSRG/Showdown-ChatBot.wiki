@@ -145,6 +145,7 @@ Módulo del Comando para Torneos
 `tour <formato / tier>, [elimination/rr]` | Crea un torneo con la configuración por defecto | tour | **A**
 `tour <formato>, [type=elim/rr/double-elim/double-rr], [auto-start=Tiempo de inicio (mins)], [dq=Autodq (mins)], [users=Usuarios máximos], [rounds=Rondas], [name=Nombre], [rules=Reglas (separadas por comas)]` | Crea un torneo configuración personalizada | tour | **A**
 `tour start` | Inicia un torneo (Si no lo hace por defecto) | tour | **A**
+`tourlog [sala]` | Lista los últimos 20 torneos finalizados en la sala | tourlog | **I**
 
 Módulo de las Clasificaciones de Torneos
 ------------
