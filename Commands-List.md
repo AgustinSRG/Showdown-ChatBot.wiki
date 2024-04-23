@@ -36,7 +36,7 @@ Core Module
 `grant <permission>, <rank>` | Configures a permission | grant | **C**
 `set <permission>, <rank>` | Configures a permission in a room | set | **C**
 `lang <language>` | Changes the language of a chat room | set | **C**
-`eval <javascript>` | Executes arbitrry javascript. Note: Only available on debug mode | *(Only excepted users)* | **D**
+`eval <javascript>` | Executes arbitrary javascript. Note: Only available on debug mode | *(Only excepted users)* | **D**
 `hotpatch` | Reloads the commands source files | *(Only excepted users)*  | **D**
 `parserignore <user>` | Locks an user from using the bot commands | *(Only excepted users)* | **D**
 `parserunignore <user>` | Unlocks an user from using the bot commands | *(Only excepted users)* | **D**
