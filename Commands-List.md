@@ -143,6 +143,7 @@ Tour Command Module
 `tour <format>, [elimination/rr]` | Creates a tournament with default parameters | tour | **A**
 `tour <format>, [type=elim/rr/double-elim/double-rr], [auto-start=Auto start time (mins)], [dq=Autodq (mins)], [users=Max users], [rounds=Rounds], [name=Name], [rules=Rules (Split by commas)]` | Creates a tournament custom parameters | tour | **A**
 `tour start` | Starts the tournament (if it does not do it automatically) | tour | **A**
+`tourlog [room]` | Lists the last 20 tournaments made in the room | tourlog | **I**
 
 Tour Leaderboards Module
 ------------
