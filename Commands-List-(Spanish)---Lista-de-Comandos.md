@@ -150,6 +150,9 @@ Módulo del Comando para Torneos
 `tourpollset list` | Lista los conjuntos de formatos para encuestas de torneos | tourpollset | **I**
 `tourpollset add <Nombre>, <Formato>, <Formato>, [...]` | Añade un conjunto de formatos para encuestas de torneos | tourpollset | **C**
 `tourpollset delete <Nombre>` | Elimina un conjunto de formatos para encuestas de torneos | tourpollset | **C**
+`tourcustomformat list` | Lista los formatos personalizados de torneos | tourcustomformat | **I**
+`tourcustomformat add <Nombre>, <Formato>, <Regla>, [...]` | Añade un formato personalizado para torneos | tourcustomformat | **C**
+`tourcustomformat delete <Nombre>` | Elimina un formato personalizado para torneos | tourcustomformat | **C**
 
 Módulo de las Clasificaciones de Torneos
 ------------
