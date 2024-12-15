@@ -146,6 +146,9 @@ Módulo del Comando para Torneos
 `tour <formato>, [type=elim/rr/double-elim/double-rr], [auto-start=Tiempo de inicio (mins)], [dq=Autodq (mins)], [users=Usuarios máximos], [rounds=Rondas], [name=Nombre], [rules=Reglas (separadas por comas)]` | Crea un torneo configuración personalizada | tour | **A**
 `tour start` | Inicia un torneo (Si no lo hace por defecto) | tour | **A**
 `tourlog [sala]` | Lista los últimos 20 torneos finalizados en la sala | tourlog | **I**
+`tourpollset list` | Lista los conjuntos de formatos para encuestas de torneos | tourpollset | **I**
+`tourpollset add <Nombre>, <Formato>, <Formato>, [...]` | Añade un conjunto de formatos para encuestas de torneos | tourpollset | **C**
+`tourpollset delete <Nombre>` | Elimina un conjunto de formatos para encuestas de torneos | tourpollset | **C**
 
 Módulo de las Clasificaciones de Torneos
 ------------
