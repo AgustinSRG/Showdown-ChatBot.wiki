@@ -148,6 +148,9 @@ Tour Command Module
 `tourpollset list` | Lists format sets for tournament polls | tourpollset | **I**
 `tourpollset add <Name>, <Format>, <Format>, [...]` | Adds a format set for tournament polls | tourpollset | **C**
 `tourpollset delete <Name>` | Deletes a format set for tournament polls | tourpollset | **C**
+`tourcustomformat list` | Lists custom formats for tournaments | tourcustomformat | **I**
+`tourcustomformat add <Name>, <Format>, <Rule>, [...]` | Adds a custom format for tournaments | tourcustomformat | **C**
+`tourcustomformat delete <Name>` | Deletes a custom format for tournaments | tourcustomformat | **C**
 
 Tour Leaderboards Module
 ------------
