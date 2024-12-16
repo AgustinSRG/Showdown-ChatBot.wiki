@@ -153,6 +153,9 @@ Módulo del Comando para Torneos
 `tourcustomformat list` | Lista los formatos personalizados de torneos | tourcustomformat | **I**
 `tourcustomformat add <Nombre>, <Formato>, <Regla>, [...]` | Añade un formato personalizado para torneos | tourcustomformat | **C**
 `tourcustomformat delete <Nombre>` | Elimina un formato personalizado para torneos | tourcustomformat | **C**
+`tourformatalias list` | Lista los alias de formatos para torneos | tourformatalias | **I**
+`tourformatalias add <Nombre>, <Formato>` | Añade un alias de formato para torneos | tourformatalias | **C**
+`tourformatalias delete <Nombre>` | Elimina un alias de formato para torneos | tourformatalias | **C**
 
 Módulo de las Clasificaciones de Torneos
 ------------
