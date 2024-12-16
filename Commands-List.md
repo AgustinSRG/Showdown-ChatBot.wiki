@@ -151,6 +151,9 @@ Tour Command Module
 `tourcustomformat list` | Lists custom formats for tournaments | tourcustomformat | **I**
 `tourcustomformat add <Name>, <Format>, <Rule>, [...]` | Adds a custom format for tournaments | tourcustomformat | **C**
 `tourcustomformat delete <Name>` | Deletes a custom format for tournaments | tourcustomformat | **C**
+`tourformatalias list` | Lists format aliases for tournaments | tourformatalias | **I**
+`tourformatalias add <Name>, <Format>` | Adds an alias for a format for the tournaments command | tourformatalias | **C**
+`tourformatalias delete <Name>` | Deletes aan alias of a format for the tournament command | tourformatalias | **C**
 
 Tour Leaderboards Module
 ------------
