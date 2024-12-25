@@ -4,6 +4,7 @@
 **How I can update my bot if I have an old version but I do not want to lose the configuration**
  - If you installed the bot using git, before running the bot use the command `git pull https://github.com/AgustinSRG/Showdown-ChatBot.git` and git will automatically update your bot without touching any configuration files.
  - If you downloaded a release, just download a newest release and overwrite the files. The configuration files will not be overwritten because they are not present in the release.
+ - If you used the Docker image, just update it using `docker pull asanrom/showdown-chatbot:latest` and re-create the container.
 
 **How I can exit Showdown-ChatBot application in order to restart it**
  - Go to the control panel to the `Admin` option and use the button `Exit Process`
