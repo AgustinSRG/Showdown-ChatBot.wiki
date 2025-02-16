@@ -201,6 +201,11 @@ Battle Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
+`addteam <name>, <format>, <PokePast link>` | Adds a team to the bot's team database, via a [PokePast](https://pokepast.es/) link | teams | **C**
+`deleteteam <name>` | Deletes a team from the bot's team database | teams | **C**
+`getteam <name>` | Gets a team from the bot's team database | teams | **I**
+`listteams <format>` | Gets a list of the teams the bot has for a specific format | teams | **I**
+`listallteams` | Gets a complete list of all the teams in the bot's database | teams | **I**
 `chall <user>, <format>` | Challenges an user | chall | **A**
 `cancelchallenge` | Cancels current challenge request | chall | **A**
 `searchbattle <format>` | Search a battle in ladder and returns the link | searchbattle | **A**
