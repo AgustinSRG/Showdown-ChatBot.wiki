@@ -209,6 +209,8 @@ Battle Module
 `chall <user>, <format>` | Challenges an user | chall | **A**
 `cancelchallenge` | Cancels current challenge request | chall | **A**
 `searchbattle <format>` | Search a battle in ladder and returns the link | searchbattle | **A**
+`jointour` | Forces the bot to join a tournament | jointour | **A**
+`leavetour` | Forces the bot to leave a tournament | jointour | **A**
 `evalbattle <javascript>` | Executes arbitrry javascript in a battle context. Note: Only available on debug mode | *(Only excepted users)* | **D**
 
 HtmlBox Commands Module
