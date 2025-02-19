@@ -211,6 +211,8 @@ Módulo de Combates Automáticos
 `chall <usuario>, <formato>` | Envía un reto a un usuario | chall | **A**
 `cancelchallenge` | Cancela el reto | chall | **A**
 `searchbattle <formato>` | Busca una batalla en ladder y devuelve el link en caso de encontrarla | searchbattle | **A**
+`jointour` | Fuerza al bot a unirse a un torneo | jointour | **A**
+`leavetour` | Fuerza al bot a abandonar un torneo | jointour | **A**
 `evalbattle <javascript>` | Ejecuta un script en un contexto de batalla. Nota: Solo disponible en el modo debug | *(Only excepted users)* | **D**
 
 Módulo de Comandos HTML
