@@ -27,6 +27,7 @@ Development
 
 Public Add-ons
 ------------
+ - [UNO shortcut command](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Add-on:-UNO-shortcut-command)
  - [Youtube Link Recognition (for YouTube related rooms)](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Add-on:-Youtube-link-recognizer)
  - [Automated Promotion to Voice (for free rooms or groupchats)](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Add-on:-Automated-promotion-to-voice)
  - [Automated Response Template (for developers)](https://gist.github.com/asanrom/b2fb8630342a87b1f49917bfd2d3669a)
