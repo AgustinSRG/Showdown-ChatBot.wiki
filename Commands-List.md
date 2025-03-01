@@ -104,6 +104,7 @@ Games Module
 `ambush <max players>` | Craetes a game of ambush | games | **A**
 `blackjack <max players>` | Creates a game of blackjack | games | **A**
 `passbomb <max players>` | Creates a game of pass-the-bomb | games | **A**
+`uno [max players], [auto start - minutes], [auto-dq - minutes]` | Creates a game of UNO | games | **A**
 `players` | Gets the players list of an active game | games\* | **I**
 `end` | Terminates a game | games | **A**
 
