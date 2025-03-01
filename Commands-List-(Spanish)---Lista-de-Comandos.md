@@ -106,6 +106,7 @@ Módulo de Juegos
 `ambush <jugadores max>` | Inicia un juego de ambush | games | **A**
 `blackjack <jugadores max>` | Inicia un juego de blackjack | games | **A**
 `passbomb <jugadores max>` | Inicia un juego de pass-the-bomb | games | **A**
+`uno [jugadores max], [inicio automático - minutos], [dq automático - minutos]` | Inicia un juego de UNO | games | **A**
 `players` | Obtiene la lista de jugadores inscritos en un juego activo | games\* | **I**
 `end` | Finaliza un juego en marcha | games | **A**
 
