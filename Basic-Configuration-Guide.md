@@ -6,7 +6,7 @@ The default administration account is `admin` with password `admin`. Note: It is
 ------------
 
 In the `Admin` menu option you can configure these important values:
- - **Current Server Url** - Set here the public URL of your control panel. For example: `https://control.bot.example.com`. This URL is used in order to generate links to provide HTML data, like the tables for tournaments leaderboards system.
+ - **Control panel Url** - Set here the public URL of your control panel. For example: `https://control.bot.example.com`. This URL is used in order to generate links to provide HTML data, like the tables for tournaments leaderboards system.
  - **Application Title** - Is the title that appears at the top of the control panel
  - If you are running the bot through a proxy (for example openshift) mark the option `Check this option if you are using a proxy for your application`
 
