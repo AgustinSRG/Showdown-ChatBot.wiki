@@ -65,12 +65,16 @@ Misc Module
 `regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
 `autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
 `pick <option1>, <option2>, [...]` | Randomly picks between 2 or more options | random\* | **A**
-`poke` | Gets a random pokemon | randpoke\* | **A**
+`poke` | Picks a random pokemon | randpoke\* | **A**
+`randommove` | Picks a random move | random\* | **A**
+`randomitem` | Picks a random item | random\* | **A**
+`randomability` | Picks a random ability | random\* | **A**
+`randomnature` | Picks a random nature | random\* | **A**
+`randomdata` | Shows a random !dt (Pokemon, moves, items, abilities) | random\* | **A**
 `hashpoke <text>` | Gets a pseudo-random pokemon using a text | random\* | **A**
 `randomanswer` | Gets a random anwer (helix, 8ball command) | randomanswer\* | **A**
 `randomformat [filter], [...]` | Gets a random format. You can filter so the result contain certain words in the name. Example: .randformat doubles | random\* | **A**
 `randomrandomformat [filter], [...]` | Gets a random format with randomly generated teams. You can filter so the result contain certain words in the name. Example: .randomrandomformat doubles | random\* | **A**
-`randomdata` | Shows a random !dt (Pokemon, moves, items, abilities) | random\* | **A**
 
 Quote-Joke Module
 ------------
