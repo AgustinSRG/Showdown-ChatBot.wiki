@@ -38,12 +38,12 @@ Módulo Base
 `grant <permiso>, <rango>` | Configura el rango necesario para un permiso por defecto | grant | **C**
 `set <permiso>, <rango>` | Lo mismo que `grant` pero específico para una sala | set | **C**
 `lang <idioma>` | Cambie el idioma que usa el bot para una sala | set | **C**
-`eval <javascript>` | Ejecuta un script. Solo disponible e el modo debug | *(Solo desarolladores)* | **D**
-`hotpatch` | Recarga los archivos de comandos | *(Solo desarolladores)*  | **D**
-`parserignore <usuario>` | Bloquea a un usuario para que no pueda usar comandos del bot | *(Solo desarolladores)* | **D**
-`parserunignore <usuario>` | Desbloquea a un usuario para que pueda usar comandos | *(Solo desarolladores)* | **D**
-`setcontrolroom <sala>, <target room>` | Establece una sala de control | *(Solo desarolladores)* | **C**
-`rmcontrolroom <sala>` | Elimina la configuración de una sala de control | *(Solo desarolladores)* | **C**
+`eval <javascript>` | Ejecuta un script. Solo disponible e el modo debug | (Solo desarolladores) | **D**
+`hotpatch` | Recarga los archivos de comandos | (Solo desarolladores)  | **D**
+`parserignore <usuario>` | Bloquea a un usuario para que no pueda usar comandos del bot | (Solo desarolladores) | **D**
+`parserunignore <usuario>` | Desbloquea a un usuario para que pueda usar comandos | (Solo desarolladores) | **D**
+`setcontrolroom <sala>, <target room>` | Establece una sala de control | (Solo desarolladores) | **C**
+`rmcontrolroom <sala>` | Elimina la configuración de una sala de control | (Solo desarolladores) | **C**
 `null` | Comando comodín que no hace nada | - | **D**
 
 Módulo de Pokemon
@@ -68,11 +68,15 @@ Módulo de Variedad
 `autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
 `pick <opción 1>, <opción 2>, [...]` | Elije al azar entre 2 o más opciones | random\* | **A**
 `poke` | Obtiene un pokemon aleatorio | randpoke\* | **A**
+`randommove` | Elije un movimiento al azar | random\* | **A**
+`randomitem` | Elije un objeto al azar | random\* | **A**
+`randomability` | Elije una habilidad al azar | random\* | **A**
+`randomnature` | Elije una naturaleza al azar | random\* | **A**
+`randomdata` | Muestra un !dt aleatorio (Pokemon, movimientos, objetos o habilidades) | random\* | **A**
 `hashpoke <texto>` | Obtiene un pokemon predeterminado para un texto | random\* | **A**
 `randomanswer` | Responde con una frase aleatoria (Es el clásico comando helix / 8ball) | randomanswer\* | **A**
 `randomformat [filtro], [...]` | Obtiene un formato de batalla aleatorio. Se puede filtrar para que el comando tenga ciertas palabras en el nombre. Ejemplo: .randformat doubles | random\* | **A**
 `randomrandomformat [filtro], [...]` | Obtiene un formato de batalla aleatorio con la condición de que sea con equipos aleatorios. Se puede filtrar para que el comando tenga ciertas palabras en el nombre. Ejemplo: .randomrandomformat doubles | random\* | **A**
-`randomdata` | Muestra un !dt aleatorio (Pokemon, movimientos, objetos o habilidades) | random\* | **A**
 
 Módulo de Citas y Chistes
 ------------
@@ -214,7 +218,7 @@ Módulo de Combates Automáticos
 `searchbattle <formato>` | Busca una batalla en ladder y devuelve el link en caso de encontrarla | searchbattle | **A**
 `jointour` | Fuerza al bot a unirse a un torneo | jointour | **A**
 `leavetour` | Fuerza al bot a abandonar un torneo | jointour | **A**
-`evalbattle <javascript>` | Ejecuta un script en un contexto de batalla. Nota: Solo disponible en el modo debug | *(Only excepted users)* | **D**
+`evalbattle <javascript>` | Ejecuta un script en un contexto de batalla. Nota: Solo disponible en el modo debug | (Solo desarrolladores) | **D**
 
 Módulo de Comandos HTML
 ------------
