@@ -36,12 +36,12 @@ Core Module
 `grant <permission>, <rank>` | Configures a permission | grant | **C**
 `set <permission>, <rank>` | Configures a permission in a room | set | **C**
 `lang <language>` | Changes the language of a chat room | set | **C**
-`eval <javascript>` | Executes arbitrary javascript. Note: Only available on debug mode | *(Only excepted users)* | **D**
-`hotpatch` | Reloads the commands source files | *(Only excepted users)*  | **D**
-`parserignore <user>` | Locks an user from using the bot commands | *(Only excepted users)* | **D**
-`parserunignore <user>` | Unlocks an user from using the bot commands | *(Only excepted users)* | **D**
-`setcontrolroom <room>, <target room>` | Sets a control room | *(Only excepted users)* | **C**
-`rmcontrolroom <room>` | Removes a control room | *(Only excepted users)* | **C**
+`eval <javascript>` | Executes arbitrary javascript. Note: Only available on debug mode | (Only excepted users) | **D**
+`hotpatch` | Reloads the commands source files | (Only excepted users)  | **D**
+`parserignore <user>` | Locks an user from using the bot commands | (Only excepted users) | **D**
+`parserunignore <user>` | Unlocks an user from using the bot commands | (Only excepted users) | **D**
+`setcontrolroom <room>, <target room>` | Sets a control room | (Only excepted users) | **C**
+`rmcontrolroom <room>` | Removes a control room | (Only excepted users) | **C**
 `null` | Does nothing. Only for development purposes | - | **D**
 
 Pokemon Module
@@ -216,7 +216,7 @@ Battle Module
 `searchbattle <format>` | Search a battle in ladder and returns the link | searchbattle | **A**
 `jointour` | Forces the bot to join a tournament | jointour | **A**
 `leavetour` | Forces the bot to leave a tournament | jointour | **A**
-`evalbattle <javascript>` | Executes arbitrry javascript in a battle context. Note: Only available on debug mode | *(Only excepted users)* | **D**
+`evalbattle <javascript>` | Executes arbitrry javascript in a battle context. Note: Only available on debug mode | (Only excepted users) | **D**
 
 HtmlBox Commands Module
 ------------
