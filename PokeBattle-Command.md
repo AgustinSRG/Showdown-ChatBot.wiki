@@ -7,7 +7,7 @@ The moves, stats, item, ability and other properties of the pokemon are chosen r
 The engine is very simplified:
 
  - Only damage, no status moves or secondary effects
- - If a pokemon does not have any moves that dela some damage, it will use `Struggle`
+ - If a pokemon does not have any moves that deal some damage, it will use `Struggle`
 
 ### Specify pokemon properties
 
