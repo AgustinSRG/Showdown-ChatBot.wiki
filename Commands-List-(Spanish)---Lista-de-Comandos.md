@@ -219,6 +219,7 @@ Módulo de Combates Automáticos
 `searchbattle <formato>` | Busca una batalla en ladder y devuelve el link en caso de encontrarla | searchbattle | **A**
 `jointour` | Fuerza al bot a unirse a un torneo | jointour | **A**
 `leavetour` | Fuerza al bot a abandonar un torneo | jointour | **A**
+`pokebattle <Pokemon> vs <Pokemon>` | Simula una batalla 1vs1 entre 2 Pokemon. Para más información: https://github.com/AgustinSRG/Showdown-ChatBot/wiki/PokeBattle-Command | pokebattle | **A** 
 `evalbattle <javascript>` | Ejecuta un script en un contexto de batalla. Nota: Solo disponible en el modo debug | (Solo desarrolladores) | **D**
 
 Módulo de Comandos HTML
