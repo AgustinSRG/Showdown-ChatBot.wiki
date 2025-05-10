@@ -217,6 +217,7 @@ Battle Module
 `searchbattle <format>` | Search a battle in ladder and returns the link | searchbattle | **A**
 `jointour` | Forces the bot to join a tournament | jointour | **A**
 `leavetour` | Forces the bot to leave a tournament | jointour | **A**
+`pokebattle <Pokemon> vs <Pokemon>` | Simulates a 1vs1 Pokemon battle. For more details check: https://github.com/AgustinSRG/Showdown-ChatBot/wiki/PokeBattle-Command | pokebattle | **A** 
 `evalbattle <javascript>` | Executes arbitrry javascript in a battle context. Note: Only available on debug mode | (Only excepted users) | **D**
 
 HtmlBox Commands Module
