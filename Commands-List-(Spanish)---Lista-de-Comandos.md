@@ -66,6 +66,7 @@ Módulo de Variedad
 `regdate [usuario]` | Obtiene la fecha de registro de una cuenta | regdate\* | **I**
 `regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | regdate\* | **I**
 `autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
+`usernamecolor [usuario]` | Obtiene el color de un nombre de usuario en Pokemon Showdown | usernamecolor\* | **I**
 `pick <opción 1>, <opción 2>, [...]` | Elije al azar entre 2 o más opciones | random\* | **A**
 `poke` | Obtiene un pokemon aleatorio | randpoke\* | **A**
 `randommove` | Elije un movimiento al azar | random\* | **A**
