@@ -64,6 +64,7 @@ Misc Module
 `regdate [user]` | Gets the register date of an user | regdate\* | **I**
 `regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
 `autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
+`usernamecolor [name]` | Gets the Pokemon Showdown username color of the specified username | usernamecolor\* | **I**
 `pick <option1>, <option2>, [...]` | Randomly picks between 2 or more options | random\* | **A**
 `poke` | Picks a random pokemon | randpoke\* | **A**
 `randommove` | Picks a random move | random\* | **A**
