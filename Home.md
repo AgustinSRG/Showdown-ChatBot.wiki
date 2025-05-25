@@ -18,6 +18,7 @@ Configuration
 
  - [Basic Configuration Guide](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Basic-Configuration-Guide)
  - [Dynamic Commands](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Dynamic-Commands)
+ - [Tournament leaderboards](https://github.com/AgustinSRG/Showdown-ChatBot/wiki/Configure-a-tournament-leaderboards-in-a-room)
 
 Development
 ------------
