@@ -193,7 +193,7 @@ Custom Leaderboards Module
 `tourldbcustom rename, <Table>, <New Name>` | Changes the name of a leaderboards table. | ldbcustomconfig | **C**
 `tourldbcustom config, <Table>, win: W, final: F, semi_final: S` | Changes the configuration on how the points are computed for a table. The formula is: `Points = win_count * W + finals_count * F + semi_finals_count * S + extra_points` | ldbcustomconfig | **C**
 `tourldbcustom title, <Table>, <Title>` | Sets a custom title for the leaderboards table. | ldbcustomconfig | **C**
-`tourldbcustom description, <Table>, <Title>` | Sets a custom description for the leaderboards table. | ldbcustomconfig | **C**
+`tourldbcustom description, <Table>, <Description>` | Sets a custom description for the leaderboards table. | ldbcustomconfig | **C**
 `tourldbcustom add-alias, <Table>, <Alias>` | Adds an alias for the leaderboards table. | ldbcustomconfig | **C**
 `tourldbcustom rm-alias, <Table>, <Alias>` | Removes an alias for the leaderboards table. | ldbcustomconfig | **C**
 `tourldbcustom auto, <Table>, <on/off>` | Enables or disables the automatic mode for the leaderboards table. When the automatic mode is enabled, the bot will consider every tournament in the room as official, so it will count for the points. | ldbcustomconfig | **C**
