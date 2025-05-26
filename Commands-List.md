@@ -150,6 +150,7 @@ Tour Command Module
 `tour <format>, [type=elim/rr/double-elim/double-rr], [auto-start=Auto start time (mins)], [dq=Autodq (mins)], [users=Max users], [rounds=Rounds], [name=Name], [rules=Rules (Split by commas)]` | Creates a tournament custom parameters | tour | **A**
 `tour poll (format set), [type=elim/rr/double-elim/double-rr], [auto-start=Auto start time (mins)], [dq=Autodq (mins)], [users=Max users], [rounds=Rounds], [poll-options=Number of poll options], [poll-time=Poll trime (mins)]` | Creates a poll for users to choose a format. Then, creates a tornemment in the format with most votes. | tour | **A**
 `tour start` | Starts the tournament (if it does not do it automatically) | tour | **A**
+`tour end` | Ends the tournament before it starts | tour | **A**
 `tourlog [room]` | Lists the last 20 tournaments made in the room | tourlog | **I**
 `tourpollset list` | Lists format sets for tournament polls | tourpollset | **I**
 `tourpollset add <Name>, <Format>, <Format>, [...]` | Adds a format set for tournament polls | tourpollset | **C**
