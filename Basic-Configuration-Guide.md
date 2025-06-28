@@ -19,7 +19,7 @@ Use the button `Save Changes` to save your configuration changes.
 In the menu option `Bot Configuration` you can choose the server you want the bot to join. There are three possible cases:
 
  - You might want to use [Smogon Official Server (Main Server)](http://play.pokemonshowdown.com/). In that case use the option `Set Default Values` and `Save Changes`
- - Maybe you want to use a [Registered Server](http://pokemonshowdown.com/servers/), in that case you can use the *get-server* tool, in the `Tools` menu option, to get the **server**, **port** and **serverid** paramenters.
+ - Maybe you want to use a [Registered Server](http://pokemonshowdown.com/servers/), in that case type the client URL in the field next to the `Get server details` button and then click that button to load the connection details for that server.
  - Or, you may want to use an unregistered server, then you must edit manually the parameters.
 
 3 - Bot account
