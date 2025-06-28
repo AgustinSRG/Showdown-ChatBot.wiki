@@ -251,11 +251,12 @@ Módulo de Timers
 `timer <minutes>, <seconds>` | Inicia un cronómetro, especificando la duración en minutos y segundos | timer | **A**
 `stoptimer [nombre]` | Elimina un cronómetro si este no ha terminado | timer | **A**
 `stopalltimers` | Elimina todos los cronómetros activos de la sala | timer | **A**
+`showtimers [sala]` | Muestra la lista de cronómetros activos de la sala. | timer | **I**
 `repeat <duración (ej: 1h 30m)>, <mensaje>` | Comienza a repetir un mensaje | repeat | **A**
 `repeatcommand <duración (ej: 1h 30m)>, <comando>` | Comienza a repetir un comando | repeatcmd | **A**
 `clearrepeat <mensaje>` | Deja de repetir el mensaje | repeat | **A**
 `clearrepeatroom <sala>, <mensaje>` | Deja de repetir el mensaje en la sala | clearrepeatroom | **A**
-`showrepeats` | Muestra la lista de mensajes que se están repitiendo. | repeat | **I**
+`showrepeats [sala]` | Muestra la lista de mensajes que se están repitiendo. | repeat | **I**
 `clearallrepeats` | Deja de repetir todos los mensajes | repeat | **A**
 
 Módulo de Frases de Entrada
