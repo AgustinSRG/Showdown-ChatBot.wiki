@@ -249,11 +249,12 @@ Timers Module
 `timer <minutes>, <seconds>` | Starts a timer, specifying the minutes and seconds | timer | **A**
 `stoptimer [name]` | Stops a timer before it reaches its natural end | timer | **A**
 `stopalltimers` | Stops all active timers in the room | timer | **A**
+`showtimers [room]` | Shows list of active timers in a room | timer | **I**
 `repeat <duration (eg: 1h 30m)>, <message>` | Starts repeating a message | repeat | **A**
 `repeatcommand <duration (eg: 1h 30m)>, <command>` | Starts repeating a command | repeatcmd | **A**
 `clearrepeat <message>` | Clears the repeating message | repeat | **A**
 `clearrepeatroom <room>, <message>` | Clears the repeating message for the room | clearrepeatroom | **A**
-`showrepeats` | Shows list of repeating messages | repeat | **I**
+`showrepeats [room]` | Shows list of repeating messages | repeat | **I**
 `clearallrepeats` | Clears all repeating messages | repeat | **A**
 
 Join-Phrases Module
