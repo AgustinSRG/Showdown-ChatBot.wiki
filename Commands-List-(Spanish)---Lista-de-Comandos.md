@@ -218,6 +218,8 @@ Módulo de Combates Automáticos
 `chall <usuario>, <formato>` | Envía un reto a un usuario | chall | **A**
 `cancelchallenge` | Cancela el reto | chall | **A**
 `searchbattle <formato>` | Busca una batalla en ladder y devuelve el link en caso de encontrarla | searchbattle | **A**
+`startladdering <formato>, [...]` | Comienza a buscar batallas en la ladder | searchbattle | **A**
+`stopladdering` | Para de buscar batallas en la ladder | searchbattle | **A**
 `jointour` | Fuerza al bot a unirse a un torneo | jointour | **A**
 `leavetour` | Fuerza al bot a abandonar un torneo | jointour | **A**
 `pokebattle <Pokemon> vs <Pokemon>` | Simula una batalla 1vs1 entre 2 Pokemon. Para más información: https://github.com/AgustinSRG/Showdown-ChatBot/wiki/PokeBattle-Command | pokebattle | **A** 
