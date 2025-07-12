@@ -216,6 +216,8 @@ Battle Module
 `chall <user>, <format>` | Challenges an user | chall | **A**
 `cancelchallenge` | Cancels current challenge request | chall | **A**
 `searchbattle <format>` | Search a battle in ladder and returns the link | searchbattle | **A**
+`startladdering <format>, [...]` | Starts searching battles in ladder | searchbattle | **A**
+`stopladdering` | Stops searching battles in ladder | searchbattle | **A**
 `jointour` | Forces the bot to join a tournament | jointour | **A**
 `leavetour` | Forces the bot to leave a tournament | jointour | **A**
 `pokebattle <Pokemon> vs <Pokemon>` | Simulates a 1vs1 Pokemon battle. For more details check: https://github.com/AgustinSRG/Showdown-ChatBot/wiki/PokeBattle-Command | pokebattle | **A** 
