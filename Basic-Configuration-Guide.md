@@ -8,7 +8,7 @@ The default administration account is `admin` with password `admin`. Note: It is
 In the `Admin` menu option you can configure these important values:
  - **Control panel Url** - Set here the public URL of your control panel. For example: `https://control.bot.example.com`. This URL is used in order to generate links to provide HTML data, like the tables for tournaments leaderboards system.
  - **Application Title** - Is the title that appears at the top of the control panel
- - **Pokemon Showdown Message Throttle Delay (milliseconds)**: Set it to `600` if your bot is a regular user in the server. Set it to `150` if your bot has a global rank or a staff rank in a public room of the server.
+ - **Maximum message sending speed**: Depending on your bot account ranks, set it accordingly to prevent losing messages.
  - If you are running the bot through a proxy (for example openshift) mark the option `Check this option if you are using a proxy for your application`
 
 Use the button `Save Changes` to save your configuration changes.
