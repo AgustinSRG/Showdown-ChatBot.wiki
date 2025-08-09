@@ -35,6 +35,9 @@ Módulo Base
 `setsubcmd <comando indizado>, <subcomando>, <mensaje>` | Crea un subcomando en un comando indizado existente | commands | **C**
 `rmcmd <comando>` | Elimina un comando dinámico | commands | **C**
 `rmsubcmd <comando indizado>, <subcomando>` | Elimina un subcomando | commands | **C**
+`setavatar <avatar>` | Cambia el avatar del bot (hace que el bot use `/avatar <avatar>`). | botconfig  | **C**
+`setstatusmessage <mensaje>` | Cambia el mensaje de estado del bot (hace que el bot use `/status <message>`). | botconfig  | **C**
+`clearstatusmessage` | Elimina el mensaje de estado del bot. | botconfig  | **C**
 `grant <permiso>, <rango>` | Configura el rango necesario para un permiso por defecto | grant | **C**
 `set <permiso>, <rango>` | Lo mismo que `grant` pero específico para una sala | set | **C**
 `lang <idioma>` | Cambie el idioma que usa el bot para una sala | set | **C**
