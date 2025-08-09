@@ -33,6 +33,9 @@ Core Module
 `setsubcmd <index command>, <subcommand>, <message>` | Creates a subcommand for an existing index command | commands | **C**
 `rmcmd <cmd>` | Removes a dynamic command | commands | **C**
 `rmsubcmd <index command>, <subcommand>` | Removes a subcommand | commands | **C**
+`setavatar <avatar>` | Changes the bot avatar (makes the bot run `/avatar <avatar>`). | botconfig  | **C**
+`setstatusmessage <message>` | Changes the bot status message (makes the bot run `/status <message>`). | botconfig  | **C**
+`clearstatusmessage` | Clears the bot status message. | botconfig  | **C**
 `grant <permission>, <rank>` | Configures a permission | grant | **C**
 `set <permission>, <rank>` | Configures a permission in a room | set | **C**
 `lang <language>` | Changes the language of a chat room | set | **C**
