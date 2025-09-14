@@ -59,15 +59,31 @@ Pokemon Module
 `usage <pokemon>, [tier], [top/high/mid/low]` | Gets the usage stats of a pokemon (via Smogon) | usage\* | **I**
 `usagedata <pokemon>, [tier], [top/high/mid/low]` | Shows usage data of a Pokemon (via Smogon) | usagedata\* | **I**
 
+User profiles Module
+------------
+
+| Usage | Description | Permission | |
+| ----- | ----------  | --- | --- |
+`userprofile [user]` | Displays the profile of an user | profile\* | **I**
+`regdate [user]` | Gets the register date of an user | regdate\* | **I**
+`regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
+`autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
+`usernamecolor [name]` | Gets the Pokemon Showdown username color of the specified username | usernamecolor\* | **I**
+`setuserprofileimage [user], <Image URL>, <Width>, <Height>` | Sets a custom image to be displayed in the profile (for example, a signature or animated GIF) | profileimage / profileadmin | **C**
+`deleteuserprofileimage [user]` | Deletes the custom image for the profile | profileimage / profileadmin | **C**
+`addbadge <Badge name>, <Image URL>, [Badge description]` | Adds a new badge | badgeadmin | **C**
+`updatebadge <Badge name>, <New badge name> <Image URL>, [Badge description]` | Modifies an existing badge | badgeadmin | **C**
+`rmbadge <Badge name>` | Deletes an existing badge | badgeadmin | **C**
+`givebadge <User>, <Badge>` | Gives a badge to an user | badgegive | **A**
+`takebadge <User>, <Badge>` | Takes a badge from an user | badgegive | **A**
+`listbadges [user]` | Gets the list of badges. Specify an username to get the badges hold by an user | profile\* | **I**
+`listbadgesraw` | Gets the full list of badges in raw text format | profile\* | **I**
+
 Misc Module
 ------------
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`regdate [user]` | Gets the register date of an user | regdate\* | **I**
-`regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
-`autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
-`usernamecolor [name]` | Gets the Pokemon Showdown username color of the specified username | usernamecolor\* | **I**
 `pick <option1>, <option2>, [...]` | Randomly picks between 2 or more options | random\* | **A**
 `poke` | Picks a random pokemon | randpoke\* | **A**
 `randommove` | Picks a random move | random\* | **A**
