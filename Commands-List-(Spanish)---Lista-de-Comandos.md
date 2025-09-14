@@ -61,15 +61,31 @@ Módulo de Pokemon
 `usage <pokemon>, [tier], [top/high/mid/low]` | Obtiene el uso medio de un pokemon en ladder (via Smogon) | usage\* | **I**
 `usagedata <pokemon>, [tier], [top/high/mid/low]` | Muestra los datos de uso de un Pokemon (via Smogon) | usagedata\* | **I**
 
+Módulo de perfiles de usuario
+------------
+
+| Uso | Descripción | Permiso | |
+| ----- | ----------  | --- | --- |
+`userprofile [usuario]` | Muestra el perfil de un usuario | profile\* | **I**
+`regdate [usuario]` | Obtiene la fecha de registro de una cuenta | regdate\* | **I**
+`regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | regdate\* | **I**
+`autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
+`usernamecolor [usuario]` | Obtiene el color de un nombre de usuario en Pokemon Showdown | usernamecolor\* | **I**
+`setuserprofileimage [usuario], <URL de imagen>, <Ancho>, <Alto>` | Establece una imagen personalizada para mostrarse en el perfil. Por ejemplo, una firma o un GIF animado. | profileimage / profileadmin | **C**
+`deleteuserprofileimage [user]` | Elimina la imagen personalizada del perfil | profileimage / profileadmin | **C**
+`addbadge <Nombre de la Medalla>, <URL de imagen>, [Descripción de la medalla]` | Añade una nueva medalla | badgeadmin | **C**
+`updatebadge <Nombre de la Medalla>, <Nuevo nombre de la Medalla> <URL de imagen>, [Descripción de la medalla]` | Modifica una medalla existente | badgeadmin | **C**
+`rmbadge <Nombre de la Medalla>` | Elimina una medalla existente | badgeadmin | **C**
+`givebadge <Usuario>, <Medalla>` | Entrega una medalla a un usuario | badgegive | **A**
+`takebadge <Usuario>, <Medalla>` | Retira una medalla de un usuario | badgegive | **A**
+`listbadges [usuario]` | Obtiene la lista de medallas. Especifique un usuario para obtener las medallas de un usuario. | profile\* | **I**
+`listbadgesraw` | Obtiene la lista completa de medallas existentes, en formato de texto. | profile\* | **I**
+
 Módulo de Variedad
 ------------
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`regdate [usuario]` | Obtiene la fecha de registro de una cuenta | regdate\* | **I**
-`regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | regdate\* | **I**
-`autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
-`usernamecolor [usuario]` | Obtiene el color de un nombre de usuario en Pokemon Showdown | usernamecolor\* | **I**
 `pick <opción 1>, <opción 2>, [...]` | Elije al azar entre 2 o más opciones | random\* | **A**
 `poke` | Obtiene un pokemon aleatorio | randpoke\* | **A**
 `randommove` | Elije un movimiento al azar | random\* | **A**
