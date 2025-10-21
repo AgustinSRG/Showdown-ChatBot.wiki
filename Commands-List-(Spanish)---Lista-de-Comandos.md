@@ -16,6 +16,7 @@ Módulo Base
 `contime` | Indica el tiempo de conexión (el tiempo desde que el bot se conectó al servidor) | info\* | **I**
 `seen <usuario>` | Comprueba el último momento en el que le bot vio a un determinado usuario | - | **I**
 `alts <usuario>` | Obtiene la lista de alts conocidas por el bot para un determinado usuario. Estas alts se obtienen con los cambios de nombre. la lista completa de alts solo la puede ver el staff global de Pokemon Showdown| alts | **I**
+`cleanalts <user | *>` | Limpia el registro de alts | cleanalts | **A**
 `dyncmdlist` | Obtiene el link a la lista de comandos dinámicos. | info\* | **I**
 `joinrooms <sala>, [...]` | Comando para que el bot se una a salas | joinroom | **A**
 `leaverooms <sala>, [...]` | Comando para que el bot abandone salas | joinroom | **A**
