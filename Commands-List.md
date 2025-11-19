@@ -27,6 +27,7 @@ Core Module
 `exec <cmd>` | Executes a command | - | **A**
 `execdyn <cmd>` | Executes a dynamic command | - | **A**
 `wall <cmd>` | Executes a command and replies with an /announce message | wall\* | **A**
+`nohtml <cmd>` | Executes a command, indicating that the bot should reply with text instead of HTML when possible. | - | **A**
 `setalias <alias>, <command>` | Creates an alias for an existing command | commands | **C**
 `rmalias <alias>` | Removes an alias | commands | **C**
 `setcmd <cmd>, <message>` | Creates a text dynamic command | commands | **C**
