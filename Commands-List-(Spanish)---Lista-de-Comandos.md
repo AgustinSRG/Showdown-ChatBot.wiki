@@ -28,7 +28,7 @@ Módulo Base
 `exec <comando>` | Comando comodín para ejecutar otros comandos | - | **A**
 `execdyn <comando>` | Comando comodín para ejecutar comandos dinámicos | - | **A**
 `wall <comando>` | Ejecuta un comando haciendo que el bot responda con /announce a menos que el comando falle | wall\* | **A**
-`nohtml <cmd>` | Ejecuta un comando, indicando al bot que debe responder con texto en lugar de HTML si es posible. | - | **A**
+`nohtml <comando>` | Ejecuta un comando, indicando al bot que debe responder con texto en lugar de HTML si es posible. | - | **A**
 `setalias <alias>, <comando>` | Crea un alias para un comando | commands | **C**
 `rmalias <alias>` | Elimina un alias de un comando | commands | **C**
 `temp <texto>` | Cambia la variable temporal| commands | **C**
