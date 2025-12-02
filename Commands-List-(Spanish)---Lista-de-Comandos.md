@@ -73,8 +73,12 @@ Módulo de perfiles de usuario
 `regtime [usuario]` | Obtiene la edad de una cuenta (desde que fue registrada) | regdate\* | **I**
 `autoconfirmedhelp [usuario]` | Obtiene ayuda sobre el estado auto-confirmado de una cuenta | - | **I**
 `usernamecolor [usuario]` | Obtiene el color de un nombre de usuario en Pokemon Showdown | usernamecolor\* | **I**
-`setuserprofileimage [usuario], <URL de imagen>, <Ancho>, <Alto>` | Establece una imagen personalizada para mostrarse en el perfil. Por ejemplo, una firma o un GIF animado. | profileimage / profileadmin | **C**
-`deleteuserprofileimage [user]` | Elimina la imagen personalizada del perfil | profileimage / profileadmin | **C**
+`setuserprofileimage [usuario], <URL de imagen>, <Ancho>, <Alto>` | Establece una imagen personalizada para mostrarse en el perfil. Por ejemplo, una firma o un GIF animado. | profilesettings / profileadmin | **C**
+`deleteuserprofileimage [usuario]` | Elimina la imagen personalizada del perfil | profilesettings / profileadmin | **C**
+`setprofilebackground [usuario], <image or color>` | Establece el color o imagen de fondo del perfil | profilesettings / profileadmin | **C**
+`clearprofilebackground [usuario]` | Elimina el color o imagen de fondo del perfil | profilesettings / profileadmin | **C**
+`setprofiletextcolor [usuario], <color>` | Establece el color del texto del perfil | profilesettings / profileadmin | **C**
+`clearprofiletextcolor [usuario]` | Elimina el color de texto del perfil | profilesettings / profileadmin | **C**
 `addbadge <Nombre de la Medalla>, <URL de imagen>, [Descripción de la medalla]` | Añade una nueva medalla | badgeadmin | **C**
 `updatebadge <Nombre de la Medalla>, <Nuevo nombre de la Medalla> <URL de imagen>, [Descripción de la medalla]` | Modifica una medalla existente | badgeadmin | **C**
 `rmbadge <Nombre de la Medalla>` | Elimina una medalla existente | badgeadmin | **C**
