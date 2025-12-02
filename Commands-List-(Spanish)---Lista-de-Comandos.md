@@ -137,6 +137,7 @@ Módulo de Juegos
 `blackjack <jugadores max>` | Inicia un juego de blackjack | games | **A**
 `passbomb <jugadores max>` | Inicia un juego de pass-the-bomb | games | **A**
 `uno [jugadores max], [inicio automático - minutos], [dq automático - minutos]` | Inicia un juego de UNO | games | **A**
+`summon [rondas], [máx respuestas por ronda], [tiempo de ronda en segundos]` | Inicia un juego de Summon (Adivinar el Pokemon) | games | **A**
 `players` | Obtiene la lista de jugadores inscritos en un juego activo | games\* | **I**
 `end` | Finaliza un juego en marcha | games | **A**
 
