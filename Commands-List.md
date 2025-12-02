@@ -1,4 +1,4 @@
-This guide is an index with all **static commands** present in *Showdown Chatbot*. A static command is a command present by default in the bot and also cannot be removed without edditing the source files or disabling the modules. These commands give Pokemon Showdown users the capacity to interact with the bot and administrators to control it without accesing the control panel (note that there are a lot of configuration options only avaliable using the control pannel).
+This guide is an index with all **static commands** present in *Showdown ChatBot*. A static command is a command present by default in the bot and also cannot be removed without editing the source files or disabling the modules. These commands give Pokemon Showdown users the capacity to interact with the bot and administrators to control it without accessing the control panel (note that there are a lot of configuration options only available using the control panel).
 
 For each command, this guide gives the usage (or different usage modes), the description of what the command does, the permission required to use the command (\* means that the command can be used by anyone via private message, but requires certain permission to make the bot reply in a chat room) and the command type (**A** means Action Command, **C** means Configuration command, **I** means Information Command and **D** means development command)
 
@@ -123,18 +123,19 @@ Games Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`anagrams <games>, [answer time]` | Craetes a game of anagrams | games | **A**
+`anagrams <games>, [answer time]` | Creates a game of anagrams | games | **A**
 `hangman [max fails]` | Creates a game of hangman | games | **A**
 `texthangman` | Creates a game of hangman (text mode) | games | **A**
-`pokeanagrams <games>, [answer time]` | Craetes a game of poke-anagrams | games | **A**
+`pokeanagrams <games>, [answer time]` | Creates a game of poke-anagrams | games | **A**
 `pokehangman [max fails]` | Creates a game of poke-hangman | games | **A**
 `textpokehangman [max fails]` | Creates a game of poke-hangman (text mode) | games | **A**
-`trivia <games>, [answer time]` | Craetes a game of trivia | games | **A**
+`trivia <games>, [answer time]` | Creates a game of trivia | games | **A**
 `kunc <games>, [answer time]` | Creates a game of kunc | games | **A**
-`ambush <max players>` | Craetes a game of ambush | games | **A**
+`ambush <max players>` | Creates a game of ambush | games | **A**
 `blackjack <max players>` | Creates a game of blackjack | games | **A**
 `passbomb <max players>` | Creates a game of pass-the-bomb | games | **A**
 `uno [max players], [auto start - minutes], [auto-dq - minutes]` | Creates a game of UNO | games | **A**
+`summon [rounds], [max guesses per round], [round time in seconds]` | Creates a game of Summon (Pokemon Guessing) | games | **A**
 `players` | Gets the players list of an active game | games\* | **I**
 `end` | Terminates a game | games | **A**
 
