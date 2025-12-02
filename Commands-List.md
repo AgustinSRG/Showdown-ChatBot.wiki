@@ -71,8 +71,12 @@ User profiles Module
 `regtime [user]` | Gets the old of an user accoount | regdate\* | **I**
 `autoconfirmedhelp [user]` | Provides help of the autoconfirmed status of an account | - | **I**
 `usernamecolor [name]` | Gets the Pokemon Showdown username color of the specified username | usernamecolor\* | **I**
-`setuserprofileimage [user], <Image URL>, <Width>, <Height>` | Sets a custom image to be displayed in the profile (for example, a signature or animated GIF) | profileimage / profileadmin | **C**
-`deleteuserprofileimage [user]` | Deletes the custom image for the profile | profileimage / profileadmin | **C**
+`setuserprofileimage [user], <Image URL>, <Width>, <Height>` | Sets a custom image to be displayed in the profile (for example, a signature or animated GIF) | profilesettings / profileadmin | **C**
+`deleteuserprofileimage [user]` | Deletes the custom image for the profile | profilesettings / profileadmin | **C**
+`setprofilebackground [user], <image or color>` | Sets the background color or image for the profile | profilesettings / profileadmin | **C**
+`clearprofilebackground [user]` | Clears the background color or image for the profile | profilesettings / profileadmin | **C**
+`setprofiletextcolor [user], <color>` | Sets the text color for the profile | profilesettings / profileadmin | **C**
+`clearprofiletextcolor [user]` | Clears the text color for the profile | profilesettings / profileadmin | **C**
 `addbadge <Badge name>, <Image URL>, [Badge description]` | Adds a new badge | badgeadmin | **C**
 `updatebadge <Badge name>, <New badge name> <Image URL>, [Badge description]` | Modifies an existing badge | badgeadmin | **C**
 `rmbadge <Badge name>` | Deletes an existing badge | badgeadmin | **C**
