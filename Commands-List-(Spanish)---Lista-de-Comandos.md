@@ -238,8 +238,8 @@ Módulo de Combates Automáticos
 | ----- | ----------  | --- | --- |
 `addteam <nombre>, <formato>, <link a PokePast>` | Añade un equipo a la base de datos del bot, a través de un enlace a [PokePast](https://pokepast.es/) | teams | **C**
 `deleteteam <nombre>` | Elimina un equipo de la base de datos del bot | teams | **C**
-`getteam <nombre>` | Obtiene un equipo de la base de datos del bot | teams | **I**
-`listteams <formato>` | Obtiene una lista de los equipos que el bot posee para un formato específico | teams | **I**
+`getteam <nombre>` | Obtiene un equipo de la base de datos del bot | viewteams | **I**
+`listteams <formato>` | Obtiene una lista de los equipos que el bot posee para un formato específico | viewteams | **I**
 `listallteams` | Obtiene una lista completa de todos los equipos en la base de datos del bot | teams | **I**
 `chall <usuario>, <formato>` | Envía un reto a un usuario | chall | **A**
 `cancelchallenge` | Cancela el reto | chall | **A**
