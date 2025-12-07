@@ -236,7 +236,7 @@ Módulo de Combates Automáticos
 
 | Uso | Descripción | Permiso | |
 | ----- | ----------  | --- | --- |
-`addteam <nombre>, <formato>, <link a PokePast>` | Añade un equipo a la base de datos del bot, a través de un enlace a [PokePast](https://pokepast.es/) | teams | **C**
+`addteam <nombre>, <formato>, <link del equipo>` | Añade un equipo a la base de datos del bot, a través de un enlace a [PokePast](https://pokepast.es/) o un enlace al equipo en Pokemon Showdown (https://teams.pokemonshowdown.com/) | teams | **C**
 `deleteteam <nombre>` | Elimina un equipo de la base de datos del bot | teams | **C**
 `getteam <nombre>` | Obtiene un equipo de la base de datos del bot | viewteams | **I**
 `listteams <formato>` | Obtiene una lista de los equipos que el bot posee para un formato específico | viewteams | **I**
