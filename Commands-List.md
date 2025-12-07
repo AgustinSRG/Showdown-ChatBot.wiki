@@ -234,7 +234,7 @@ Battle Module
 
 | Usage | Description | Permission | |
 | ----- | ----------  | --- | --- |
-`addteam <name>, <format>, <PokePast link>` | Adds a team to the bot's team database, via a [PokePast](https://pokepast.es/) link | teams | **C**
+`addteam <name>, <format>, <Team link>` | Adds a team to the bot's team database, via a [PokePast](https://pokepast.es/) link or a Pokemon Showdown team link (https://teams.pokemonshowdown.com/) | teams | **C**
 `deleteteam <name>` | Deletes a team from the bot's team database | teams | **C**
 `getteam <name>` | Gets a team from the bot's team database | viewteams | **I**
 `listteams <format>` | Gets a list of the teams the bot has for a specific format | viewteams | **I**
