@@ -101,6 +101,7 @@ Misc Module
 `randomanswer` | Gets a random anwer (helix, 8ball command) | randomanswer\* | **A**
 `randomformat [filter], [...]` | Gets a random format. You can filter so the result contain certain words in the name. Example: .randformat doubles | random\* | **A**
 `randomrandomformat [filter], [...]` | Gets a random format with randomly generated teams. You can filter so the result contain certain words in the name. Example: .randomrandomformat doubles | random\* | **A**
+`wiki <topic>, [language]` | Gets information about a topic from Wikipedia. | wikipedia\* | **A**
 
 Quote-Joke Module
 ------------
