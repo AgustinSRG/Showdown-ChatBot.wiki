@@ -103,6 +103,7 @@ Módulo de Variedad
 `randomanswer` | Responde con una frase aleatoria (Es el clásico comando helix / 8ball) | randomanswer\* | **A**
 `randomformat [filtro], [...]` | Obtiene un formato de batalla aleatorio. Se puede filtrar para que el comando tenga ciertas palabras en el nombre. Ejemplo: .randformat doubles | random\* | **A**
 `randomrandomformat [filtro], [...]` | Obtiene un formato de batalla aleatorio con la condición de que sea con equipos aleatorios. Se puede filtrar para que el comando tenga ciertas palabras en el nombre. Ejemplo: .randomrandomformat doubles | random\* | **A**
+`wiki <tema>, [idioma]` | Obtiene información sobre un tema de Wikipedia. | wikipedia\* | **A**
 
 Módulo de Citas y Chistes
 ------------
