@@ -15,7 +15,7 @@ Core Module
 `contime` | Gets the connection time (the time since the bot connected to the server) | info\* | **I**
 `seen <user>` | Gets the last time an user was seen by the bot | - | **I**
 `alts <user>` | Gets the alts of an user. Note: There alts are known via renames. Full alts (Ip base) are only available via the /alts server command only for the staff members| alts | **I**
-`cleanalts <user \| *>` | Cleans the alts registry | cleanalts | **A**
+`cleanalts <user / all>` | Cleans the alts registry | cleanalts | **A**
 `dyncmdlist` | Gets the dynamic commands list. | info\* | **I**
 `joinrooms <room>, [...]` | Command to make the bot joins rooms | joinroom | **A**
 `leaverooms <room>, [...]` | Command to make the bot leaves rooms | joinroom | **A**
