@@ -250,7 +250,7 @@ Módulo de Combates Automáticos
 `jointour` | Fuerza al bot a unirse a un torneo | jointour | **A**
 `leavetour` | Fuerza al bot a abandonar un torneo | jointour | **A**
 `listbattles` | Devuelve a lista de batallas en las que se encuentra el bot | battlecontrol | **I**
-`forfeit` | Obliga al bot a abandonar una batalla | battlecontrol | **A**
+`forfeit [id-de-batalla]` | Obliga al bot a abandonar una batalla | battlecontrol | **A**
 `pokebattle <Pokemon> vs <Pokemon>` | Simula una batalla 1vs1 entre 2 Pokemon. Para más información: https://github.com/AgustinSRG/Showdown-ChatBot/wiki/PokeBattle-Command | pokebattle | **A** 
 `evalbattle <javascript>` | Ejecuta un script en un contexto de batalla. Nota: Solo disponible en el modo debug | (Solo desarrolladores) | **D**
 
